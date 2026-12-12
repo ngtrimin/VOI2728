@@ -42,6 +42,7 @@ const ll MOD=1e9+7;
 const ll LOG=30;
 
 ll p[MaxN+1];
+ll n;
 
 signed main(){
     ntm;
@@ -49,6 +50,7 @@ signed main(){
     freopen(NAME".out","w",stdout);
     string s;
     cin>>s;
+    n=s.size();
     ll m;
     cin>>m;
     for(int i=0;i<n;i++)p[i]=i;
