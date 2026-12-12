@@ -72,6 +72,11 @@ signed main(){
     		pre.pb(s[j]);
     		j++;
     	}
+    	bool check=true;
+    	for(int q=0;q<pre.size();q++){
+    		if(!isdigit(pre[q]))check=false;
+    		else if(pre[q]==0&&q==0)check=false;
+    	}
     	i=j;
     }
 }
