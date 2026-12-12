@@ -75,8 +75,14 @@ signed main(){
     	}
     	bool check=true;
     	for(int q=0;q<pre.size();q++){
-    		if(!isdigit(pre[q]))check=false;
-    		else if(pre[q]==0&&q==0)check=false;
+    		if(!isdigit(pre[q])){
+    			check=false;
+    			break;
+    		}
+    		else if(pre[q]==0&&q==0){
+    			check=false;
+    			break;
+    		}
     	}
     	if(check)a.pb(pre);
     	else b.pb(pre);
