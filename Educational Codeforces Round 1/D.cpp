@@ -45,6 +45,7 @@ ll n,m,k;
 char a[MaxN+1][MaxN+1];
 bool vis[MaxN+1][MaxN+1];
 bool id[MaxN+1][MaxN+1];
+bool ans[MaxN+1];
 
 signed main(){
     ntm;
