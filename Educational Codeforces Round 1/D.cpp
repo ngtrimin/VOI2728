@@ -57,35 +57,36 @@ signed main(){
     }
     vector<int>dx={1,-1,0,0};
     vector<int>dy={0,0,-1,1};
-    while(k--){
-    	int x,y;
-    	cin>>x>>y;
-    	queue<pii>q;
-    	q.push({x,y});
-    	memset(vis,0,sizeof vis);
-    	vis[x][y]=1;
-    	ll ans=0;
-    	while(!q.empty()){
-    		int u=q.front().fi;
-    		int v=q.front().se;
-    		q.pop();
-    		for(int t=0;t<4;t++){
-    			int nx=u+dx[t];
-    			int ny=v+dy[t];
-	    			if(nx>0&&nx<=n&&ny>0&&ny<=m&&!vis[nx][ny]){
-	    				ll cnt=0;
-		    				if(a[nx][ny]=='*'){
-		    					cnt++;
-		    				}
-		    				else{
-		    					q.push({nx,ny});
-		    					vis[nx][ny]=1;
-		    				}
-	    				ans+=cnt;
-	    			}
+    //subtask1
+    // while(k--){
+    // 	int x,y;
+    // 	cin>>x>>y;
+    // 	queue<pii>q;
+    // 	q.push({x,y});
+    // 	memset(vis,0,sizeof vis);
+    // 	vis[x][y]=1;
+    // 	ll ans=0;
+    // 	while(!q.empty()){
+    // 		int u=q.front().fi;
+    // 		int v=q.front().se;
+    // 		q.pop();
+    // 		for(int t=0;t<4;t++){
+    // 			int nx=u+dx[t];
+    // 			int ny=v+dy[t];
+	//     			if(nx>0&&nx<=n&&ny>0&&ny<=m&&!vis[nx][ny]){
+	//     				ll cnt=0;
+	// 	    				if(a[nx][ny]=='*'){
+	// 	    					cnt++;
+	// 	    				}
+	// 	    				else{
+	// 	    					q.push({nx,ny});
+	// 	    					vis[nx][ny]=1;
+	// 	    				}
+	//     				ans+=cnt;
+	//     			}
 	    			
-	    		}
-    		}
-    		cout<<ans<<'\n';
-    	}
+	//     		}
+    // 		}
+    // 		cout<<ans<<'\n';
+    // 	}
 }
