@@ -93,9 +93,9 @@ signed main(){
     		pair<int,char>f2=dq.front();
     		dq.pob();
     		dq.pop_front();
-    		f[f2.se]++;
-    		f[f1.se]--;
-    		if(f[f1.se]==0)f.erase(f1.se);
+    		f[f1.se]++;
+    		f[f2.se]--;
+    		if(f[f2.se]==0)f.erase(f2.se);
     	}
     	string A="";
     	string T="";
