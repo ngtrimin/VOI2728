@@ -72,15 +72,13 @@ signed main(){
     		for(int t=0;t<4;t++){
     			int nx=u+dx[t];
     			int ny=v+dy[t];
-	    			if(nx>0&&nx<=n&&ny>0&&ny<=m){
+	    			if(nx>0&&nx<=n&&ny>0&&ny<=m&&!vis[nx][ny]){
 	    				ll cnt=0;
-	    				if(!vis[nx][ny]){
 		    				if(a[nx][ny]=='*'&&!vis[nx][ny]==1){
 		    					cnt++;
 		    				}
 		    				else q.push({nx,ny});
 	    					vis[nx][ny]=1;
-	    				}
 	    				ans+=cnt;
 	    			}
 	    			
