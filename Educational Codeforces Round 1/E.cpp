@@ -51,8 +51,8 @@ signed main(){
     ll t;
     cin>>t;
     	memset(dp,0x3f,sizeof dp);
-    	for(int i=1;i<=n;i++){
-    		for(int j=1;j<=m;j++)dp[i][j][i*j]=dp[i][j][0]=0;
+    	for(int i=1;i<=50;i++){
+    		for(int j=1;j<=50;j++)dp[i][j][i*j]=dp[i][j][0]=0;
     	}
     	for(int i=1;i<=50;i++){
     		for(int j=1;j<=50;j++){
