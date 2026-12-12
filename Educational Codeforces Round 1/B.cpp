@@ -45,5 +45,16 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    string s;
+    cin>>s;
+    ll m;
+    cin>>m;
+    for(int i=1;i<=m;i++){
+    	int l,r,k;
+    	cin>>l>>r>>k;
+    	l--,r--;
+    	for(int j=l;j=0;j++){
+    		p[j]=l+(k+p[j]-l)%(r-l+1);
+    	}
+    }
 }
