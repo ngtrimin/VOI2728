@@ -116,8 +116,9 @@ signed main(){
 		    				}
 		    				else g++;
 	    				}
+	    				ans[cnt]+=g;
 	    			}
-	    			ans[cnt]+=g;
+	    			
 	    		}
 	    	}
     	}
