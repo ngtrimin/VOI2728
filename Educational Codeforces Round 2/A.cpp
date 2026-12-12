@@ -88,7 +88,7 @@ signed main(){
     	}
     	if(check)a.pb(pre);
     	else b.pb(pre);
-    	i=j;
+    	i=j+1;
     }
     if(a.empty()){
     	cout<<'-';
