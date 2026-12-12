@@ -56,7 +56,7 @@ signed main(){
     	}
     	for(int i=1;i<=50;i++){
     		for(int j=1;j<=50;j++){
-    			for(int q=1;q<=min(50LL,i*j);q++){
+    			for(int q=1;q<=min(50,i*j);q++){
     				for(int x=1;x<i;x++){
     					for(int p=0;p<=q;p++){
     						if(p<=x*j&&q-p<=(i-x)*j)dp[i][j][q]=min(dp[i][j][q],j*j+dp[x][j][p]+dp[i-x][j][q-p]);
