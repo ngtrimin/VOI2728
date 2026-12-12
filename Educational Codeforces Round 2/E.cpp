@@ -48,7 +48,7 @@ ll a[MaxN+1];
 
 void dfs(int u,int p){
 	mx[u]=a[u];
-	cnt[u]=1;
+	cnt[u]=a[u];
 	for(int v : adj[u]){
 		if(v==p)continue;
 		dfs(v,u);
