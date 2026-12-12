@@ -78,7 +78,8 @@ signed main(){
     	}
     	string A="";
     	for(auto v : f){
-    		while((v.se/2)--)A.pb(v.fi);
+    		int k=v.se;
+    		while(k/2--)A.pb(v.fi);
     	}
     	string B=reverse(A.begin(),A.end());
     	cout<<A<<B;
@@ -99,8 +100,8 @@ signed main(){
     	string T="";
     	for(auto v : f){
     		int k=v.se;
-    		if(v.se%2==0)while(v.se/2--)A.pb(v.fi);
-    		if(v.se%2==1)while(v.se--)T.pb(v.fi);
+    		if(v.se%2==0)while(k/2--)A.pb(v.fi);
+    		if(v.se%2==1)while(k--)T.pb(v.fi);
     	}
     	string B=reverse(A.begin(),A.end());
     	cout<<A<<T<<B;
