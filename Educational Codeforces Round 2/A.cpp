@@ -57,6 +57,7 @@ signed main(){
     	}
     	if(i==n-1&&s[i]==';'){
     		b.pb('_');
+    		if(s[i-1]==';')b.pb('_');
     		i++;
     		continue;
     	}
