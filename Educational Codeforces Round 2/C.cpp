@@ -75,9 +75,9 @@ signed main(){
     		f[f1.se]--;
     		if(f[f1.se]==0)f.erase(f1.se);
     	}
-    	string ans="";
+    	string A="";
     	for(auto v : f){
-    		while(v.fi/2--)cout<<
+    		while(v.fi/2--)A.pb(v.se);
     	}
     }
 }
