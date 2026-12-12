@@ -51,8 +51,11 @@ signed main(){
     for(int i=0;i<s.size();i++){
     	f[s[i]]++;
     }
-    ll odd=0;
+    vector<pair<int,char>>odd={};
     for(auto v : f){
-    	if(v.se%2==1)odd++;
+    	if(v.se%2==1)odd.pb({v.se,v.fi});
+    }
+    if(s.size()%2==0){
+
     }
 }
