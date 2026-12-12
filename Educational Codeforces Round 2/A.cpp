@@ -106,7 +106,7 @@ signed main(){
     else{
     	cout<<'"';
     	for(int i=0;i<b.size();i++){
-    		if(l!="_")cout<<l;
+    		if(b[i]!="_")cout<<l;
     		if(i<b.size()-1)cout<<',';
     	}
     }
