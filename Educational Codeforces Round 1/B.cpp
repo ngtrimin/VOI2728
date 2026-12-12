@@ -62,8 +62,8 @@ signed main(){
     		p[j]=l+(k+p[j]-l)%(r-l+1);
     	}
     	for(int i=0;i<n;i++)cout<<p[i]<<' ';
-    	pre=s;
-   		for(int i=0;i<n;i++)swap(s[i],pre[p[i]]);
+    	string pre=s;
+   		for(int i=0;i<n;i++)s[i]=pre[p[i]];
     	cout<<'\n';
     	cout<<s<<'\n';
     }
