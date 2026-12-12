@@ -97,8 +97,10 @@ signed main(){
     	string A="";
     	string T="";
     	for(auto v : f){
-    		i
-    		while(v.fi/2--)A.pb(v.se);
+    		if(v.fi%2==0)while(v.fi/2--)A.pb(v.se);
+    		if(v.se%2==1)while(v.fi--)T.pb(v.se);
     	}
+    	string B=reverse(A);
+    	cout<<A<<T<<
     }
 }
