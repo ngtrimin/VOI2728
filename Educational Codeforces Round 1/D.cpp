@@ -104,6 +104,7 @@ signed main(){
 	    			int y=q.front().se;
 	    			q.pop();
 	    			for(int t=0;t<4;t++){
+	    				ll cnt=0;
 	    				int nx=x+dx[t];
 	    				int ny=y+dy[t];
 	    				if(nx>0&&ny>0&&nx<=n&&ny<=m&&!vis[nx][ny]){
