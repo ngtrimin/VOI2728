@@ -60,4 +60,5 @@ signed main(){
     		p[j]=l+(k+p[j]-l)%(r-l+1);
     	}
     }
+    for(int i=0;i<n;i++)cout<<s[p[i]];
 }
