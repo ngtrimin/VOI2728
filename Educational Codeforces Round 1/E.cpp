@@ -41,6 +41,9 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n,m,k;
+ll dp[50+5][50+5];
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
