@@ -48,12 +48,13 @@ signed main(){
     cin>>s;
     int i=0;
     vector<string>b;
+    int n=s.size();
     while(i<s.size()){
     	if(i==0&&s[i]==';'){
     		b.pb('_');
     		i++;
     		continue;
     	}
-    	if(i>0&&s[i]==';'&&s[i+1]==';')
+    	if(i==)
     }
 }
