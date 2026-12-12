@@ -79,7 +79,7 @@ signed main(){
     	string A="";
     	for(auto v : f){
     		int k=v.se;
-    		while(k/2--){
+    		while(k--){
     			k/=2;
     			A.pb(v.fi);
     		}
