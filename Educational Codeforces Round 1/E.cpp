@@ -52,7 +52,7 @@ signed main(){
     cin>>t;
     while(t--){
     	cin>>n>>m>>k;
-    	memset(dp,INF,sizeof dp);
+    	memset(dp,0x3f,sizeof dp);
     	for(int i=1;i<=n;i++){
     		for(int j=1;j<=m;j++)dp[i][j][i*j]=dp[i][j][0]=0;
     	}
