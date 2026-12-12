@@ -71,7 +71,7 @@ signed main(){
     	}
     	int j=i;
     	string pre="";
-    	while(s[j]!=';'||s[j]!=','&&j<n){
+    	while(j<n&&(s[j]!=';'||s[j]!=',')){
     		pre.pb(s[j]);
     		j++;
     	}
