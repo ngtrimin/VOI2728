@@ -64,5 +64,6 @@ signed main(){
     			if(dp[i][j]!=-1)ans=min(ans,dp[i][j]);
     		}
     	}
+    	cout<<ans<<'\n';
     }
 }
