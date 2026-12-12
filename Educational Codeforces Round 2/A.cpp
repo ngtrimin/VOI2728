@@ -77,6 +77,8 @@ signed main(){
     		if(!isdigit(pre[q]))check=false;
     		else if(pre[q]==0&&q==0)check=false;
     	}
+    	if(check)a.pb(pre);
+    	else b.pb(pre);
     	i=j;
     }
 }
