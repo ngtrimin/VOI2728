@@ -42,6 +42,8 @@ const ll MOD=1e9+7;
 const ll LOG=30;
 
 void dfs(int u,int p){
+	mx[u]=a[u];
+	cnt[u]=1;
 	for(int v : adj[u]){
 		if(v==p)continue;
 		dfs(v,u);
