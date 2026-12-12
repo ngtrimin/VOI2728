@@ -58,9 +58,9 @@ signed main(){
     		i++;
     		continue;
     	}
-    	if(i==n-1 && (s[i]==';' || s[i]==',')){
+    	if(i==n-1&&(s[i]==';'||s[i]==',')){
     		b.pb("_");
-    		if(i>0 && (s[i-1]==';' || s[i-1]==',')) b.pb("_");
+    		if(i>0&&(s[i-1]==';' || s[i-1]==','))b.pb("_");
     		i++;
     		continue;
 		}
@@ -88,7 +88,7 @@ signed main(){
     	}
     	if(check)a.pb(pre);
     	else b.pb(pre);
-    	i=j+1;
+    	i=j;
     }
     if(a.empty()){
     	cout<<'-';
