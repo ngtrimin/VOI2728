@@ -41,6 +41,17 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+void dfs(int u,int p){
+	for(int v : adj[u]){
+		if(v==p)continue;
+		dfs(v,u);
+		if(mx[v]>mx[u]){
+			mx[u]=mx[v];
+			cnt[u]=cnt[v];
+		}
+	}
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
