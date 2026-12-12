@@ -45,5 +45,10 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n>>m>>k;
+    for(int i=1;i<=n;i++){
+    	for(int j=1;j<=m;j++){
+    		cin>>a[i][j];
+    	}
+    }
 }
