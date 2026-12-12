@@ -74,7 +74,7 @@ signed main(){
     			int ny=v+dy[t];
 	    			if(nx>0&&nx<=n&&ny>0&&ny<=m&&!vis[nx][ny]){
 	    				ll cnt=0;
-		    				if(a[nx][ny]=='*'&&!vis[nx][ny]==1){
+		    				if(a[nx][ny]=='*'){
 		    					cnt++;
 		    				}
 		    				else q.push({nx,ny});
