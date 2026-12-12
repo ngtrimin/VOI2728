@@ -71,4 +71,5 @@ signed main(){
     	adj[v].pb(u);
     }
     dfs(1,1);
+    for(int i=1;i<=n;i++)cout<<cnt[i];
 }
