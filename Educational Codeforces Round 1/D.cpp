@@ -42,7 +42,7 @@ const ll MOD=1e9+7;
 const ll LOG=30;
 
 ll n,m,k;
-ll a[MaxN+1][MaxN+1];
+char a[MaxN+1][MaxN+1];
 bool vis[MaxN+1][MaxN+1];
 
 signed main(){
