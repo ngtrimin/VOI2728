@@ -106,8 +106,7 @@ signed main(){
     else{
     	cout<<'"';
     	for(string l : b){
-    		if(l=='_')cout<<',';
-    		else cout<<l;
+    		if(l!='_')cout<<l;
     	}
     }
 }
