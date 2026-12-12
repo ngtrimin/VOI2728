@@ -64,4 +64,5 @@ signed main(){
     	for(int i=0;i<n;i++)cout<<p[i]<<' ';
     	cout<<'\n';
     }
+    for(int i=0;i<n;i++)cout<<s[p[i]]<<' ';
 }
