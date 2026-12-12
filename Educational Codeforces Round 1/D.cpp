@@ -66,6 +66,8 @@ signed main(){
     		for(int t=0;t<4;t++){
     			int nx=u+dx[t];
     			int ny=u+dy[t];
+    			ll cnt=0;
+    			
     		}
     	}
     }
