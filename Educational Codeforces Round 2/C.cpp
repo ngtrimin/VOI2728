@@ -55,7 +55,7 @@ signed main(){
     // freopen(NAME".out","w",stdout);
     string s;
     cin>>s;
-    map<int,char>f;
+    map<char,int>f;
     for(int i=0;i<s.size();i++){
     	f[s[i]]++;
     }
@@ -78,7 +78,7 @@ signed main(){
     	}
     	string A="";
     	for(auto v : f){
-    		while(v.fi/2--)A.pb(v.se);
+    		while(v.se/2--)A.pb(v.fi);
     	}
     	string B=reverse(A.begin(),A.end());
     	cout<<A<<B;
@@ -98,8 +98,8 @@ signed main(){
     	string A="";
     	string T="";
     	for(auto v : f){
-    		if(v.fi%2==0)while(v.fi/2--)A.pb(v.se);
-    		if(v.se%2==1)while(v.fi--)T.pb(v.se);
+    		if(v.se%2==0)while(v.se/2--)A.pb(v.fi);
+    		if(v.se%2==1)while(v.se--)T.pb(v.fi);
     	}
     	string B=reverse(A.begin(),A.end());
     	cout<<A<<T<<B;
