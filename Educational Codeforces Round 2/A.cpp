@@ -49,7 +49,7 @@ signed main(){
     int i=0;
     vector<string>b;
     int n=s.size();
-    while(i<s.size()){
+    while(i<n){
     	if(i==0&&s[i]==';'){
     		b.pb('_');
     		i++;
