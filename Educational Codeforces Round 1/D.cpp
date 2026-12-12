@@ -106,7 +106,7 @@ signed main(){
 	    			for(int t=0;t<4;t++){
 	    				int nx=x+dx[t];
 	    				int ny=y+dy[t];
-	    				if(nx>0&&ny>0&&nx<=n&&ny<=m&&!vis[nx][ny]&&a[nx][ny]=='.'){
+	    				if(nx>0&&ny>0&&nx<=n&&ny<=m&&!vis[nx][ny]){
 	    					id[nx][ny]=cnt;
 	    					q.push({nx,ny});
 	    					vis[nx][ny]=1;
