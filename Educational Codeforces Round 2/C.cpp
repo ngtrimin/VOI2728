@@ -84,7 +84,8 @@ signed main(){
     			A.pb(v.fi);
     		}
     	}
-    	string B=reverse(A.begin(),A.end());
+    	string B=A;
+    	reverse(B.begin(),B.end());
     	cout<<A<<B;
     }
     else{
@@ -109,7 +110,8 @@ signed main(){
     		}
     		if(v.se%2==1)while(k--)T.pb(v.fi);
     	}
-    	string B=reverse(A.begin(),A.end());
+    	string B=A;
+    	reverse(B.begin(),B.end());
     	cout<<A<<T<<B;
     }
 }
