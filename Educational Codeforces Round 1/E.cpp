@@ -60,7 +60,8 @@ signed main(){
     	ll ans=INF;
     	for(int i=1;i<=sqrt(k);i++){
     		if(k%i==0){
-
+    			int j=k/i;
+    			if(dp[i][j]!=-1)ans=min(ans,dp[i][j]);
     		}
     	}
     }
