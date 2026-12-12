@@ -49,6 +49,10 @@ void dfs(int u,int p){
 			mx[u]=mx[v];
 			cnt[u]=cnt[v];
 		}
+		else if(mx[u]>mx[v])continue;
+		else{
+			cnt[u]+=cnt[v];
+		}
 	}
 }
 
