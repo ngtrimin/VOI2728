@@ -63,8 +63,8 @@ signed main(){
     	}
     	for(int i=0;i<n;i++)cout<<p[i]<<' ';
     	for(int i=0;i<n;i++)swap(s[i],s[p[i]]);
-    	cout<<s;
     	cout<<'\n';
+    	cout<<s<<'\n';
     }
     for(int i=0;i<n;i++)cout<<s[p[i]]<<' ';
 }
