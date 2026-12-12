@@ -56,6 +56,16 @@ signed main(){
     	for(int i=1;i<=n;i++){
     		for(int j=1;j<=m;j++)dp[i][j][i*j]=dp[i][j][0]=0;
     	}
-
+    	for(int i=1;i<=n;i++){
+    		for(int j=1;j<=m;j++){
+    			for(int q=1;q<=k;q++){
+    				for(int x=1;x<i;x++){
+    					for(int p=0;p<=k;p++){
+    						
+    					}
+    				}
+    			}
+    		}
+    	}
     }
 }
