@@ -90,5 +90,18 @@ signed main(){
     // 		}
     // 		cout<<ans<<'\n';
     // 	}
-
+    for(int i=1;i<=n;i++){
+    	for(int j=1;j<=m;j++){
+    		if(!vis[i][j]){
+	    		cnt++;
+	    		queue<pii>q;
+	    		q.push({i,j});
+	    		vis[i][j]=1;
+	    		id[i][j]=cnt;
+	    		while(!q.empty()){
+	    			int x=dx[]
+	    		}
+	    	}
+    	}
+    }
 }
