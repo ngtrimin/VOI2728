@@ -63,7 +63,7 @@ signed main(){
     	}
     	for(int i=0;i<n;i++)cout<<p[i]<<' ';
     	string pre=s;
-   		for(int i=0;i<n;i++)s[i]=pre[p[i]];
+   		for(int i=0;i<n;i++)s[p[i]]=pre[i];
     	cout<<'\n';
     	cout<<s<<'\n';
     }
