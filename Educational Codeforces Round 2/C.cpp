@@ -100,7 +100,7 @@ signed main(){
     		if(v.fi%2==0)while(v.fi/2--)A.pb(v.se);
     		if(v.se%2==1)while(v.fi--)T.pb(v.se);
     	}
-    	string B=reverse(A);
-    	cout<<A<<T<<
+    	string B=reverse(A.begin(),A.end());
+    	cout<<A<<T<<B;
     }
 }
