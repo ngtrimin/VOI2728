@@ -100,8 +100,9 @@ signed main(){
     		if(i<a.size()-1)cout<<',';
     	}
     	cout<<'"';
-    	cout<<'\n';
+    	
     }
+    cout<<'\n';
     if(b.empty()){
     	cout<<'-';
     }
