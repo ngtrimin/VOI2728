@@ -53,6 +53,6 @@ signed main(){
     }
     ll odd=0;
     for(auto v : f){
-    	if(v.se%2==1)ans++;
+    	if(v.se%2==1)odd++;
     }
 }
