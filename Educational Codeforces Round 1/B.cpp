@@ -59,10 +59,10 @@ signed main(){
     	cin>>l>>r>>k;
     	l--,r--;
     	for(int j=l;j<=r;j++){
-    		p[j]=l+(k+p[j]-l)%(r-l+1);
+    		s[j]=l+(k+j-l)%(r-l+1);
     	}
     	for(int i=0;i<n;i++)cout<<p[i]<<' ';
     	cout<<'\n';
     }
-    for(int i=0;i<n;i++)cout<<s[p[i]]<<' ';
+    for(int i=0;i<n;i++)cout<<s[i]<<' ';
 }
