@@ -78,7 +78,7 @@ signed main(){
     	}
     	string A="";
     	for(auto v : f){
-    		while(v.se/2--)A.pb(v.fi);
+    		while((v.se/2)--)A.pb(v.fi);
     	}
     	string B=reverse(A.begin(),A.end());
     	cout<<A<<B;
