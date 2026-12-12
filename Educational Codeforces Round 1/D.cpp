@@ -99,7 +99,14 @@ signed main(){
 	    		vis[i][j]=1;
 	    		id[i][j]=cnt;
 	    		while(!q.empty()){
-	    			int x=dx[]
+	    			int x=q.front().fi;
+	    			int y=q.front().se;
+	    			q.pop();
+	    			for(int t=0;t<4;t++){
+	    				int nx=x+dx[t];
+	    				int ny=y+dy[t];
+	    				
+	    			}
 	    		}
 	    	}
     	}
