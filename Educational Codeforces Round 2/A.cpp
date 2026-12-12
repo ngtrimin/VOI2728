@@ -52,18 +52,18 @@ signed main(){
     int n=s.size();
     while(i<n){
     	if(i==0&&((s[i]==';')||(s[i]==','))){
-    		b.pb('_');
+    		b.pb("_");
     		i++;
     		continue;
     	}
     	if(i==n-1&&((s[i]==';')||(s[i]==','))){
-    		b.pb('_');
-    		if(s[i-1]==';')b.pb('_');
+    		b.pb("_");
+    		if(s[i-1]==';')b.pb("_");
     		i++;
     		continue;
     	}
     	if(i>0&&i<n-1&&((s[i-1]==';')||(s[i-1]==','))&&((s[i]==';')||(s[i]==','))){
-    		b.pb('_');
+    		b.pb("_");
     		i++;
     		continue;
     	}
