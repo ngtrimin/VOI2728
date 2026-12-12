@@ -64,6 +64,14 @@ signed main(){
     }
     sort(odd.begin(),odd.end(),cmp);
     if(s.size()%2==0){
-
+    	deque<pair<int,char>>dq;
+    	for(pair<int,char>x : odd)dq.push_front(x);
+    	while(!dq.empty()){
+    		pair<int,char>f1=dq.back();
+    		pair<int,char>f2=dq.front();
+    		dq.pob();
+    		dq.pop_front();
+    		
+    	}
     }
 }
