@@ -60,6 +60,7 @@ signed main(){
     	q.push({x,y});
     	vis[x][y]=1;
     	memset(vis,0,sizeof vis);
+    	ll ans=0;
     	while(!q.empty()){
     		int u=q.front().fi;
     		int v=q.front().se;
@@ -80,5 +81,6 @@ signed main(){
 	    		}
     		}
     	}
+    	cout<<ans<<'\n';
     }
 }
