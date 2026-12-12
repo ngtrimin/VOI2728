@@ -72,7 +72,6 @@ signed main(){
 	    			if(nx>0&&nx<=n&&ny>0&&ny<=m){
 	    				if(a[nx][ny]=='*'&&!vis[nx][ny]==1){
 	    					cnt++;
-	    					vis[nx][ny]=1;
 	    				}
 	    				else q.push({nx,ny});
 	    				vis[nx][ny]=1;
