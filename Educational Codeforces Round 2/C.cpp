@@ -43,10 +43,7 @@ const ll LOG=30;
 
 
 bool cmp(pair<ll,char>x,pair<ll,char>y){
-	if(x.fi==y.fi){
-		return x.se<y.se;
-	}
-	return x.fi>y.fi;
+	return x.se<y.se;
 }
 
 signed main(){
@@ -72,9 +69,9 @@ signed main(){
     		pair<int,char>f2=dq.front();
     		dq.pob();
     		dq.pop_front();
-    		f[f2.se]++;
-    		f[f1.se]--;
-    		if(f[f1.se]==0)f.erase(f1.se);
+    		f[f1.se]++;
+    		f[f2.se]--;
+    		if(f[f2.se]==0)f.erase(f2.se);
     	}
     	string A="";
     	for(auto v : f){
@@ -103,13 +100,10 @@ signed main(){
     	string A="";
     	string T="";
     	for(auto v : f){
-    		int k=v.se;
-    		if(v.se%2==0){
-    			k/=2;
-    			while(k--)A.pb(v.fi);
-    		}
-    		if(v.se%2==1)while(k--)T.pb(v.fi);
-    	}
+		    int k=v.se/2;
+		    while(k--)A.pb(v.fi);
+		    if(v.se%2==1)T.pb(v.fi);
+		}
     	string B=A;
     	reverse(B.begin(),B.end());
     	cout<<A<<T<<B;
