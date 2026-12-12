@@ -71,7 +71,7 @@ signed main(){
     		q.pop();
     		for(int t=0;t<4;t++){
     			int nx=u+dx[t];
-    			int ny=u+dy[t];
+    			int ny=v+dy[t];
     			if(!vis[nx][ny]){
 	    			ll cnt=0;
 	    			if(nx>0&&nx<=n&&ny>0&&ny<=m){
