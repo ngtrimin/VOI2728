@@ -47,6 +47,7 @@ signed main(){
     freopen(NAME".out","w",stdout);
     cin>>s;
     int i=0;
+    vector<string>a;
     vector<string>b;
     int n=s.size();
     while(i<n){
