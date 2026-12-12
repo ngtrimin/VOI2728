@@ -51,6 +51,7 @@ signed main(){
     cin>>s;
     ll m;
     cin>>m;
+    for(int i=0;i<n;i++)p[i]=i;
     for(int i=1;i<=m;i++){
     	int l,r,k;
     	cin>>l>>r>>k;
