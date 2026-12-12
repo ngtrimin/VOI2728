@@ -43,7 +43,7 @@ const ll LOG=30;
 
 
 bool cmp(pair<ll,char>x,pair<ll,char>y){
-	return x.se<y.se;
+    return x.se<y.se;
 }
 
 signed main(){
@@ -54,55 +54,55 @@ signed main(){
     cin>>s;
     map<char,int>f;
     for(int i=0;i<s.size();i++){
-    	f[s[i]]++;
+        f[s[i]]++;
     }
     vector<pair<int,char>>odd={};
     for(auto v : f){
-    	if(v.se%2==1)odd.pb({v.se,v.fi});
+        if(v.se%2==1)odd.pb({v.se,v.fi});
     }
     sort(odd.begin(),odd.end(),cmp);
     if(s.size()%2==0){
-    	deque<pair<int,char>>dq;
-    	for(pair<int,char>x : odd)dq.push_front(x);
-    	while(!dq.empty()){
-    		pair<int,char>f1=dq.back();
-    		pair<int,char>f2=dq.front();
-    		dq.pob();
-    		dq.pop_front();
-    		f[f1.se]++;
-    		f[f2.se]--;
-    		if(f[f2.se]==0)f.erase(f2.se);
-    	}
-    	string A="";
-    	for(auto v : f){
-    		int k=v.se/2;
-    		while(k--)A.pb(v.fi);
-    	}
-    	string B=A;
-    	reverse(B.begin(),B.end());
-    	cout<<A<<B;
+        deque<pair<int,char>>dq;
+        for(pair<int,char>x : odd)dq.push_front(x);
+        while(!dq.empty()){
+            pair<int,char>f1=dq.back();
+            pair<int,char>f2=dq.front();
+            dq.pob();
+            dq.pop_front();
+            f[f1.se]++;
+            f[f2.se]--;
+            if(f[f2.se]==0)f.erase(f2.se);
+        }
+        string A="";
+        for(auto v : f){
+            int k=v.se/2;
+            while(k--)A.pb(v.fi);
+        }
+        string B=A;
+        reverse(B.begin(),B.end());
+        cout<<A<<B;
     }
     else{
-    	deque<pair<int,char>>dq;
-    	for(pair<int,char>x : odd)dq.push_front(x);
-    	while(dq.size()!=1){
-    		pair<int,char>f1=dq.back();
-    		pair<int,char>f2=dq.front();
-    		dq.pob();
-    		dq.pop_front();
-    		f[f1.se]++;
-    		f[f2.se]--;
-    		if(f[f2.se]==0)f.erase(f2.se);
-    	}
-    	string A="";
-    	string T="";
-    	for(auto v : f){
-		    int k=v.se/2;
-		    while(k--)A.pb(v.fi);
-		    if(v.se%2==1)T.pb(v.fi);
-		}
-    	string B=A;
-    	reverse(B.begin(),B.end());
-    	cout<<A<<T<<B;
+        deque<pair<int,char>>dq;
+        for(pair<int,char>x : odd)dq.push_front(x);
+        while(dq.size()!=1){
+            pair<int,char>f1=dq.back();
+            pair<int,char>f2=dq.front();
+            dq.pob();
+            dq.pop_front();
+            f[f1.se]++;
+            f[f2.se]--;
+            if(f[f2.se]==0)f.erase(f2.se);
+        }
+        string A="";
+        string T="";
+        for(auto v : f){
+            int k=v.se/2;
+            while(k--)A.pb(v.fi);
+            if(v.se%2==1)T.pb(v.fi);
+        }
+        string B=A;
+        reverse(B.begin(),B.end());
+        cout<<A<<T<<B;
     }
 }
