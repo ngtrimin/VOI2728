@@ -61,6 +61,7 @@ signed main(){
     	for(int j=l;j<=r;j++){
     		p[j]=l+(k+p[j]-l-1)%(r-l+1);
     	}
+    	for(int i=0;i<n;i++)cout<<p[i]<<' ';
+    	cout<<'\n';
     }
-    for(int i=0;i<n;i++)cout<<s[p[i]];
 }
