@@ -51,6 +51,8 @@ signed main(){
     		cin>>a[i][j];
     	}
     }
+    vector<int>dx={1,-1,0,0};
+    vector<int>dy={0,0,-1,1};
     while(k--){
     	int x,y;
     	cin>>x>>y;
