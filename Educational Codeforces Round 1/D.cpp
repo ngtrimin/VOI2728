@@ -76,6 +76,7 @@ signed main(){
 	    				}
 	    				else q.push({nx,ny});
 	    			}
+	    			ans+=cnt;
 	    		}
     		}
     	}
