@@ -58,6 +58,7 @@ signed main(){
     	cin>>x>>y;
     	queue<pii>q;
     	q.push({x,y});
+    	vis[x][y]=1;
     	memset(vis,0,sizeof vis);
     	while(!q.empty()){
     		int u=q.front().fi;
@@ -67,7 +68,10 @@ signed main(){
     			int nx=u+dx[t];
     			int ny=u+dy[t];
     			ll cnt=0;
-    			
+    			if(nx>0&&nx<=n&&ny>0&&ny<=m){
+    				if(a[nx][ny]=='*')cnt++;
+    				else q.push({nx,ny});
+    			}
     		}
     	}
     }
