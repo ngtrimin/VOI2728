@@ -72,5 +72,6 @@ signed main(){
     			}
     		}
     	}
+    	cout<<dp[n][m][k];
     }
 }
