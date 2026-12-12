@@ -113,7 +113,7 @@ signed main(){
 		    					q.push({nx,ny});
 		    					vis[nx][ny]=1;
 		    				}
-		    				else ans[id]++;
+		    				else ans[cnt]++;
 	    				}
 	    			}
 	    			
