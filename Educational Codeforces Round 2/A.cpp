@@ -55,6 +55,7 @@ signed main(){
     while(i<n){
     	if(i==0&&((s[i]==';')||(s[i]==','))){
     		b.pb("_");
+    		if(n==1)b.pb("_");
     		i++;
     		continue;
     	}
@@ -88,8 +89,8 @@ signed main(){
     	}
     	if(check)a.pb(pre);
     	else b.pb(pre);
-    	if(j<n&&s[j]==';'||s[j]==',')i=j+1;
-    	else i==j+1;
+    	if(j==n-1)b.pb("_");
+    	i=j+1;
     }
     if(a.empty()){
     	cout<<'-';
