@@ -100,4 +100,11 @@ signed main(){
     if(b.empty()){
     	cout<<'-';
     }
+    else{
+    	cout<<'"';
+    	for(string l : b){
+    		if(l=='_')cout<<',';
+    		else cout<<l<<',';
+    	}
+    }
 }
