@@ -43,7 +43,16 @@ const ll LOG=30;
 
 signed main(){
     ntm;
-    freopen(NAME".inp","r",stdin);
-    freopen(NAME".out","w",stdout);
-    
+    // freopen(NAME".inp","r",stdin);
+    // freopen(NAME".out","w",stdout);
+    string s;
+    cin>>s;
+    map<char,int>f;
+    for(int i=0;i<s.size();i++){
+    	f[s[i]]++;
+    }
+    ll odd=0;
+    for(auto v : f){
+    	if(v.se%2==1)ans++;
+    }
 }
