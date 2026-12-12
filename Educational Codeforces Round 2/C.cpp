@@ -75,11 +75,8 @@ signed main(){
     	}
     	string A="";
     	for(auto v : f){
-    		int k=v.se;
-    		while(k--){
-    			k/=2;
-    			A.pb(v.fi);
-    		}
+    		int k=v.se/2;
+    		while(k--)A.pb(v.fi);
     	}
     	string B=A;
     	reverse(B.begin(),B.end());
