@@ -67,11 +67,16 @@ signed main(){
     		for(int t=0;t<4;t++){
     			int nx=u+dx[t];
     			int ny=u+dy[t];
-    			ll cnt=0;
-    			if(nx>0&&nx<=n&&ny>0&&ny<=m){
-    				if(a[nx][ny]=='*')cnt++;
-    				else q.push({nx,ny});
-    			}
+    			if(!vis[x][y]){
+	    			ll cnt=0;
+	    			if(nx>0&&nx<=n&&ny>0&&ny<=m){
+	    				if(a[nx][ny]=='*'){
+	    					cnt++;
+	    					vis[nx][ny]=1;
+	    				}
+	    				else q.push({nx,ny});
+	    			}
+	    		}
     		}
     	}
     }
