@@ -97,4 +97,7 @@ signed main(){
     	cout<<'"';
     	cout<<'\n';
     }
+    if(b.empty()){
+    	cout<<'-';
+    }
 }
