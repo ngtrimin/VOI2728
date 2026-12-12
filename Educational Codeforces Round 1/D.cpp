@@ -70,7 +70,7 @@ signed main(){
     			if(!vis[x][y]){
 	    			ll cnt=0;
 	    			if(nx>0&&nx<=n&&ny>0&&ny<=m){
-	    				if(a[nx][ny]=='*'){
+	    				if(a[nx][ny]=='*'&&!vis[nx][ny]==1){
 	    					cnt++;
 	    					vis[nx][ny]=1;
 	    				}
