@@ -45,5 +45,13 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n;
+    for(int i=1;i<=n;i++)cin>>a[i];
+    for(int i=1;i<n;i++){
+    	int u,v;
+    	cin>>u>>v;
+    	adj[u].pb(v);
+    	adj[v].pb(u);
+    }
+    dfs(1,1);
 }
