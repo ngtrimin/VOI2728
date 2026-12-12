@@ -75,6 +75,7 @@ signed main(){
 	    					vis[nx][ny]=1;
 	    				}
 	    				else q.push({nx,ny});
+	    				vis[nx][ny]=1;
 	    			}
 	    			ans+=cnt;
 	    		}
