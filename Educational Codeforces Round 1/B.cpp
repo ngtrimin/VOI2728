@@ -58,7 +58,7 @@ signed main(){
     	int l,r,k;
     	cin>>l>>r>>k;
     	l--,r--;
-    	for(int j=l;j=0;j++){
+    	for(int j=l;j<=r;j++){
     		p[j]=l+(k+p[j]-l)%(r-l+1);
     	}
     }
