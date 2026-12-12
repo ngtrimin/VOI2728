@@ -81,14 +81,14 @@ signed main(){
     			check=false;
     			break;
     		}
-    		else if(pre[q]=='0'&&q==0){
+    		else if(pre[q]=='0'&&q==0&&pre.size()>1){
     			check=false;
     			break;
     		}
     	}
     	if(check)a.pb(pre);
     	else b.pb(pre);
-    	i=j;
+    	i=j+1;
     }
     if(a.empty()){
     	cout<<'-';
