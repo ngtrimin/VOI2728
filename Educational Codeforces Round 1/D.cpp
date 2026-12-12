@@ -44,7 +44,7 @@ const ll LOG=30;
 ll n,m,k;
 char a[MaxN+1][MaxN+1];
 bool vis[MaxN+1][MaxN+1];
-bool id[MaxN+1][MaxN+1];
+int id[MaxN+1][MaxN+1];
 bool ans[MaxN*MaxN+1];
 
 signed main(){
@@ -108,11 +108,10 @@ signed main(){
 	    				int nx=x+dx[t];
 	    				int ny=y+dy[t];
 	    				if(nx>0&&ny>0&&nx<=n&&ny<=m&&!vis[nx][ny]){
-	    					vis[nx][ny]=1;
 	    					if(a[nx][ny]=='.'){
 		    					id[nx][ny]=cnt;
 		    					q.push({nx,ny});
-		    					
+		    					vis[nx][ny]=1;
 		    				}
 		    				else ans[cnt]++;
 	    				}
