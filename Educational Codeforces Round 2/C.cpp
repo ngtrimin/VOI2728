@@ -55,7 +55,7 @@ signed main(){
     // freopen(NAME".out","w",stdout);
     string s;
     cin>>s;
-    map<char,int>f;
+    map<int,char>f;
     for(int i=0;i<s.size();i++){
     	f[s[i]]++;
     }
