@@ -66,6 +66,12 @@ signed main(){
     		i++;
     		continue;
     	}
-    	
+    	int j=i;
+    	string pre="";
+    	while(s[j]!=';'||s[j]!=','&&j<n){
+    		pre.pb(s[j]);
+    		j++;
+    	}
+    	i=j;
     }
 }
