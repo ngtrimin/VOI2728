@@ -62,7 +62,6 @@ signed main(){
     	cin>>x>>y;
     	queue<pii>q;
     	q.push({x,y});
-    	
     	memset(vis,0,sizeof vis);
     	vis[x][y]=1;
     	ll ans=0;
@@ -87,7 +86,6 @@ signed main(){
 	    			
 	    		}
     		}
+    		cout<<ans<<'\n';
     	}
-    	cout<<ans<<'\n';
-    }
 }
