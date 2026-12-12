@@ -42,7 +42,7 @@ const ll MOD=1e9+7;
 const ll LOG=30;
 
 ll n,m,k;
-ll dp[50+5][50+5];
+ll dp[50+5][50+5][50+5];
 
 signed main(){
     ntm;
@@ -54,6 +54,6 @@ signed main(){
     	cin>>n>>m>>k;
     	memset(dp,-1,sizeof dp);
     	dp[n][m]=0;
-    	
+
     }
 }
