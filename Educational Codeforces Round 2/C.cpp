@@ -71,7 +71,8 @@ signed main(){
     		pair<int,char>f2=dq.front();
     		dq.pob();
     		dq.pop_front();
-    		
+    		f[f2.se]++;
+    		f[f1.se]--;
     	}
     }
 }
