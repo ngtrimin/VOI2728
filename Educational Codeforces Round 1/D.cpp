@@ -108,10 +108,11 @@ signed main(){
 	    				int nx=x+dx[t];
 	    				int ny=y+dy[t];
 	    				if(nx>0&&ny>0&&nx<=n&&ny<=m&&!vis[nx][ny]){
+	    					vis[nx][ny]=1;
 	    					if(a[nx][ny]=='.'){
 		    					id[nx][ny]=cnt;
 		    					q.push({nx,ny});
-		    					vis[nx][ny]=1;
+		    					
 		    				}
 		    				else ans[cnt]++;
 	    				}
