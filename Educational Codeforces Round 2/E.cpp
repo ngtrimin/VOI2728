@@ -43,6 +43,8 @@ const ll LOG=30;
 
 ll mx[MaxN+1],cnt[MaxN+1];
 vector<ll>adj[MaxN+1];
+ll n;
+ll a[MaxN+1];
 
 void dfs(int u,int p){
 	mx[u]=a[u];
