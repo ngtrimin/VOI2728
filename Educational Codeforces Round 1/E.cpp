@@ -45,5 +45,15 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    ll t;
+    cin>>t;
+    while(t--){
+    	cin>>n>>m>>k;
+    	dp[i][j]=0;
+    	for(int i=1;i<=n;i++){
+    		for(int j=1;j<=m;j++){
+
+    		}
+    	}
+    }
 }
