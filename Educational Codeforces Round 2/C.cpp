@@ -98,6 +98,7 @@ signed main(){
     	string A="";
     	string T="";
     	for(auto v : f){
+    		int k=v.se;
     		if(v.se%2==0)while(v.se/2--)A.pb(v.fi);
     		if(v.se%2==1)while(v.se--)T.pb(v.fi);
     	}
