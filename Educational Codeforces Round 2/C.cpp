@@ -48,8 +48,8 @@ bool cmp(pair<ll,char>x,pair<ll,char>y){
 
 signed main(){
     ntm;
-    // freopen(NAME".inp","r",stdin);
-    // freopen(NAME".out","w",stdout);
+    freopen(NAME".inp","r",stdin);
+    freopen(NAME".out","w",stdout);
     string s;
     cin>>s;
     map<char,int>f;
