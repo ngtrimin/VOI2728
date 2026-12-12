@@ -51,4 +51,20 @@ signed main(){
     		cin>>a[i][j];
     	}
     }
+    while(k--){
+    	int x,y;
+    	cin>>x>>y;
+    	queue<pii>q;
+    	q.push({x,y});
+    	memset(vis,0,sizeof vis);
+    	while(!q.empty()){
+    		int u=q.front().fi;
+    		int v=q.front().se;
+    		q.pop();
+    		for(int t=0;t<4;t++){
+    			int nx=u+dx[t];
+    			int ny=u+dy[t];
+    		}
+    	}
+    }
 }
