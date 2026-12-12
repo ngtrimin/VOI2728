@@ -55,6 +55,7 @@ signed main(){
     for(auto v : f){
     	if(v.se%2==1)odd.pb({v.se,v.fi});
     }
+    sort(odd.begin(),odd.end(),cmp);
     if(s.size()%2==0){
 
     }
