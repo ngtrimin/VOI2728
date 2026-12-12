@@ -55,6 +55,6 @@ signed main(){
 		ll x;
 		cin>>x;
 		int pos=upper_bound(a+1,a+n+1,x)-a;
-		cout<<pos-1<<'\n';
+		cout<<pos-1<<' ';
 	}
 }
