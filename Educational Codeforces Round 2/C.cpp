@@ -45,7 +45,7 @@ bool cmp(pair<ll,char>x,pair<ll,char>y){
 	if(x.fi==y.fi){
 		return x.se<y.se;
 	}
-	return x.fi<y.fi;
+	return x.fi>y.fi;
 }
 
 signed main(){
