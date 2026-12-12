@@ -62,7 +62,6 @@ signed main(){
     				for(int x=1;x<i;x++){
     					for(int p=0;p<=k;p++){
     						dp[i][j][q]=min(dp[i][j][q],(j<<1)+dp[x][j][p]+dp[i-x][j][q-p]);
-    						
     					}
     				}
     			}
