@@ -88,7 +88,7 @@ signed main(){
     	}
     	if(check)a.pb(pre);
     	else b.pb(pre);
-    	if(s[j]==';'||s[j]==',')i=j;
+    	if(j<n&&s[j]==';'||s[j]==',')i=j;
     	else i==j+1;
     }
     if(a.empty()){
