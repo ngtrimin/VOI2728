@@ -93,7 +93,10 @@ signed main(){
     }
     else{
     	cout<<'"';
-    	for(string l : a)cout<<l<<',';
+    	for(int i=0;i<a.size();i++){
+    		cout<<a[i];
+    		if(i<a.size()-1)cout<<',';
+    	}
     	cout<<'"';
     	cout<<'\n';
     }
