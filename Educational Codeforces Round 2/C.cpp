@@ -79,5 +79,26 @@ signed main(){
     	for(auto v : f){
     		while(v.fi/2--)A.pb(v.se);
     	}
+    	string B=reverse(A.begin(),A.end());
+    	cout<<A<<B;
+    }
+    else{
+    	deque<pair<int,char>>dq;
+    	for(pair<int,char>x : odd)dq.push_front(x);
+    	while(dq.size()!=1){
+    		pair<int,char>f1=dq.back();
+    		pair<int,char>f2=dq.front();
+    		dq.pob();
+    		dq.pop_front();
+    		f[f2.se]++;
+    		f[f1.se]--;
+    		if(f[f1.se]==0)f.erase(f1.se);
+    	}
+    	string A="";
+    	string T="";
+    	for(auto v : f){
+    		i
+    		while(v.fi/2--)A.pb(v.se);
+    	}
     }
 }
