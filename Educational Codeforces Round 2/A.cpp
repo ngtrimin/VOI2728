@@ -88,7 +88,8 @@ signed main(){
     	}
     	if(check)a.pb(pre);
     	else b.pb(pre);
-    	i=j+1;
+    	if(s[j]==';'||s[j]==',')i=j;
+    	else i==j+1;
     }
     if(a.empty()){
     	cout<<'-';
@@ -109,8 +110,8 @@ signed main(){
     else{
     	cout<<'"';
     	for(int i=0;i<b.size();i++){
-    		if(b[i]!="_") cout<<b[i];
-			if(i<b.size()-1 || b[i]=="_") cout<<',';
+    		if(b[i]!="_")cout<<b[i];
+    		if(i<b.size()-1)cout<<',';
     	}
     	cout<<'"';
     }
