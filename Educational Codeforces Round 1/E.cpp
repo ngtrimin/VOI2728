@@ -52,7 +52,7 @@ signed main(){
     	dp[i][j]=0;
     	for(int i=1;i<=n;i++){
     		for(int j=1;j<=m;j++){
-    			if(max(i/2,i-i/2)>0)dp[max(i/2,i-i/2)][j]=dp[i][j]+dp[]
+    			if(max(i/2,i-i/2)>0)dp[max(i/2,i-i/2)][j]=dp[i][j]+(max(i/2,i-i/2)<<1);
     		}
     	}
     }
