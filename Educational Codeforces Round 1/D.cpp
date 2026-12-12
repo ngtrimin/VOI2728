@@ -62,8 +62,9 @@ signed main(){
     	cin>>x>>y;
     	queue<pii>q;
     	q.push({x,y});
-    	vis[x][y]=1;
+    	
     	memset(vis,0,sizeof vis);
+    	vis[x][y]=1;
     	ll ans=0;
     	while(!q.empty()){
     		int u=q.front().fi;
