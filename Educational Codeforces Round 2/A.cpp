@@ -45,5 +45,15 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>s;
+    int i=0;
+    vector<string>b;
+    while(i<s.size()){
+    	if(i==0&&s[i]==';'){
+    		b.pb('_');
+    		i++;
+    		continue;
+    	}
+    	if(i>0&&s[i]==';'&&s[i+1]==';')
+    }
 }
