@@ -36,7 +36,7 @@ using namespace std;
 #define NAME "TASK"
 typedef vector<ll> bignum;
 
-const ll MaxN=1e6+5;
+const ll MaxN=1000+5;
 const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
