@@ -88,4 +88,13 @@ signed main(){
     	else b.pb(pre);
     	i=j;
     }
+    if(a.empty()){
+    	cout<<'-';
+    }
+    else{
+    	cout<<'"';
+    	for(string l : a)cout<<l<<',';
+    	cout<<'"';
+    	cout<<'\n';
+    }
 }
