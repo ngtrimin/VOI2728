@@ -103,7 +103,7 @@ signed main(){
 	    			int x=q.front().fi;
 	    			int y=q.front().se;
 	    			q.pop();
-	    			ll cnt=0;
+	    			ll g=0;
 	    			for(int t=0;t<4;t++){
 	    				int nx=x+dx[t];
 	    				int ny=y+dy[t];
@@ -113,9 +113,10 @@ signed main(){
 		    					q.push({nx,ny});
 		    					vis[nx][ny]=1;
 		    				}
-		    				else cnt++;
+		    				else g++;
 	    				}
 	    			}
+	    			ans[cnt]+=g;
 	    		}
 	    	}
     	}
