@@ -49,6 +49,18 @@ void dfs(int u,int p){
 	for(int v : adj[u]){
 		if(v==p)continue;
 		dfs(v,u);
+		sz[u]+=sz[v];
+		if(sz[v]>sz[big[u]]){
+			big[u]=v;
+		}
+	}
+	tout[u]=timer;
+}
+
+void add(int col){
+	cnt[col]++;
+	if(cnt[col]>mx){
+		mx=cnt[col];
 	}
 }
 
