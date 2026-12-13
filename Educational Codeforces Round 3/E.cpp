@@ -75,7 +75,9 @@ bool join(int u,int v){
 }
 
 void dfs(int u,int p){
-	for(int v : adj[u]){
+	for(pll e : adj[u]){
+		int v=e.fi;
+		ll w=e.se;
 		if(v==p)continue;
 		depth[v]=depth[u]+1;
 		up[v][0]=u;
