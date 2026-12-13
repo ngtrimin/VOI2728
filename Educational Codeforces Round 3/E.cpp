@@ -51,7 +51,7 @@ ll dp[MaxN+1][LOG];
 bool used[MaxN+1];
 
 struct edge{
-	int u,v;
+	int u,v,id;
 	ll w;
 }E[MaxN+1];
 
