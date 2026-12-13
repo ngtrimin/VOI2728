@@ -49,6 +49,7 @@ ll depth[MaxN+1];
 ll up[MaxN+1][LOG];
 ll dp[MaxN+1][LOG];
 bool used[MaxN+1];
+ll ans[MaxN+1];
 
 struct edge{
 	int u,v,id;
@@ -152,4 +153,5 @@ signed main(){
 		if(!used[i])ans[E[i].id]=S-mx(u,v)+w;
 		else ans[E[i].id]=S;
 	}
+	for(int i=1;i<=m;i++)cout<<ans[i]<<'\n';
 }
