@@ -85,6 +85,15 @@ ll mx(int u,int v){
 			u=up[u][j];
 		}
 	}
+	if(u==v)return mx;
+	for(int j=LOG-1;j>=0;j--){
+		if(up[u][j]!=up[v][j]){
+			mx=max(mx,dp[u][j]);
+			mx=max(mx,dp[v][j]);
+			u=up[u][j];
+			v=up[v][j];
+		}
+	}
 }
 
 signed main(){
