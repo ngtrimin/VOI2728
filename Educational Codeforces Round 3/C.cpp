@@ -56,6 +56,7 @@ signed main(){
     	ans+=abs(a[i]-base);
     }  
     for(int i=n-rem+1;i<=n;i++){
-    	ans+=abs(a[i]-(base+rem));
+    	ans+=abs(a[i]-(base+1));
     }
+    cout<<ans/2;
 }
