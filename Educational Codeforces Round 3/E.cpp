@@ -124,4 +124,12 @@ signed main(){
 		}
 	}
 	dfs(1,1);
+	for(int i=1;i<=m;i++){
+		int u=E[i].u;
+		int v=E[i].v;
+		ll w=E[i].w;
+		S-=mx(u,v);
+		S+=w;
+		cout<<S<<'\n';
+	}
 }
