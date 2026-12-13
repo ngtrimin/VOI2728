@@ -52,6 +52,10 @@ signed main(){
 	ll sum=0;
 	for(int i=n;i>=1;i--){
 		cnt++;
-
+		sum+=a[i];
+		if(sum>=m){
+			break;
+		}
 	}
+	cout<<cnt;
 }
