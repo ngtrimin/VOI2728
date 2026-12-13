@@ -71,11 +71,25 @@ void dfs2(int u,int p,bool keep){
 	if(big[u])dfs2(big[u],u,1);
 	add(a[u]);
 	for(int v : adj[u])if(v!=p&&v!=big[u])for(int t=tin[v];t<=tout[v];t++)add(a[pos[t]]);
+	if(!keep){
+		for(int t=tin[v];t<=tout[v];t++)a[pos[t]]--;
+		mx=0,sum=0;
+	}
 }
 
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n;
+    for(int i=1;i<=n;i++)cin>>a[i];
+    for(int i=1;i<n;i++){
+    	int u,v;
+    	cin>>u>>v;
+    	adj[u].pb(v);
+    	adj[v].pb(u);
+    }
+    dfs(1,1);
+    dfs(1,1,1);
+
 }
