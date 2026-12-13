@@ -102,7 +102,7 @@ signed main(){
     	adj[u].pb(v);
     	adj[v].pb(u);
     }
-    dfs(1,1);
-    dfs2(1,1,1);
+    dfs(1,0);
+    dfs2(1,0,1);
     for(int i=1;i<=n;i++)cout<<ans[i]<<' ';
 }
