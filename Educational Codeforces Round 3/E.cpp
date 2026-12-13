@@ -91,4 +91,5 @@ signed main(){
 			adj[v].pb({u,w});
 		}
 	}
+	dfs(1,1);
 }
