@@ -36,10 +36,10 @@ using namespace std;
 #define NAME "TASK"
 typedef vector<ll> bignum;
 
-const ll MaxN=1e6+5;
+const ll MaxN=2e5+5;
 const ll INF=1e18;
 const ll MOD=1e9+7;
-const ll LOG=30;
+const ll LOG=20;
 
 ll n,m;
 vector<pll>adj[MaxN+1];
