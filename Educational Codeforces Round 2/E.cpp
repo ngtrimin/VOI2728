@@ -61,6 +61,7 @@ void add(int col){
 	cnt[col]++;
 	if(cnt[col]>mx){
 		mx=cnt[col];
+		sum=col;
 	}
 }
 
