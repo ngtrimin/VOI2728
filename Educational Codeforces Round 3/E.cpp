@@ -65,6 +65,16 @@ bool join(int u,int v){
 	return true;
 }
 
+void dfs(int u,int p){
+	for(int v : adj[u]){
+		if(v==p)continue;
+		depth[v]=depth[u]+1;
+		up[v][0]=u;
+		dp[v][0]=w;
+		dfs(v,u);
+	}
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
