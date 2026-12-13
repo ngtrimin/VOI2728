@@ -75,6 +75,18 @@ void dfs(int u,int p){
 	}
 }
 
+ll mx(int u,int v){
+	if(depth[u]<depth[v])swap(u,v);
+	int k=depth[u]-depth[v];
+	ll mx=-INF;
+	for(int j=LOG-1;j>=0;j--){
+		if(k&(1<<j)){
+			mx=max(mx,dp[u][j]);
+			u=up[u][j];
+		}
+	}
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
