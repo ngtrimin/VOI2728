@@ -48,6 +48,7 @@ ll sz[MaxN+1];
 ll depth[MaxN+1];
 ll up[MaxN+1][LOG];
 ll dp[MaxN+1][LOG];
+bool used[MaxN+1];
 
 struct edge{
 	int u,v;
