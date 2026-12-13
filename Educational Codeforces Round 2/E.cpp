@@ -80,7 +80,7 @@ void add(int col){
 
 void dfs2(int u,int p,bool keep){
 	for(int v : adj[u])if(v!=p&&v!=big[u])dfs2(v,u,0);
-	if(big[u])dfs2(big[u],u,1);
+	if(big[u]!=-1)dfs2(big[u],u,1);
 	add(a[u]);
 	for(int v : adj[u])if(v!=p&&v!=big[u])for(int t=tin[v];t<=tout[v];t++)add(a[pos[t]]);
 	ans[u]=sum;
