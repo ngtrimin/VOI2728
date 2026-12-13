@@ -41,6 +41,14 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n,m;
+vector<pll>adj[MaxN+1];
+ll par[MaxN+1];
+ll sz[MaxN+1];
+ll depth[MaxN+1];
+ll up[MaxN+1][LOG];
+ll dp[MaxN+1][LOG];
+
 struct edge{
 	int u,v;
 	ll w;
