@@ -66,6 +66,10 @@ void add(int col){
 	else if(cnt[col]==mx)sum+=col;
 }
 
+void dfs(int u,int p,bool keep){
+	for(int v : adj[u])dfs(v,u,0);
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
