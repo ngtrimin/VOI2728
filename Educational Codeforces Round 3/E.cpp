@@ -144,8 +144,7 @@ signed main(){
 		int u=E[i].u;
 		int v=E[i].v;
 		ll w=E[i].w;
-		S-=mx(u,v);
-		S+=w;
-		cout<<S<<'\n';
+		if(!used[i])cout<<S-mx(u,v)+w<<'\n';
+		else cout<<S<<'\n';
 	}
 }
