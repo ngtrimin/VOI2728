@@ -63,7 +63,7 @@ void add(int col){
 		mx=cnt[col];
 		sum=col;
 	}
-	else if()
+	else if(cnt[col]==mx)sum+=col;
 }
 
 signed main(){
