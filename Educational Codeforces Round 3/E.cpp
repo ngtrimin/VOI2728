@@ -124,6 +124,12 @@ signed main(){
 		}
 	}
 	dfs(1,1);
+	for(int j=1;j<LOG;j++){
+		for(int i=1;i<=n;i++){
+			up[i][j]=up[up[i][j-1]][j-1];
+			dp[i][j]=max(dp[i][j-1],dp[up[i][j-1]][j-1]);
+		}
+	}
 	for(int i=1;i<=m;i++){
 		int u=E[i].u;
 		int v=E[i].v;
