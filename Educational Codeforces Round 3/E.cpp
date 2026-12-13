@@ -111,6 +111,7 @@ signed main(){
     freopen(NAME".out","w",stdout);
     cin>>n>>m;
     for(int i=1;i<=m;i++)cin>>E[i].u>>E[i].v>>E[i].w;
+    for(int i=1;i<=n;i++)par[i]=i,sz[i]=1;
     sort(E+1,E+m+1,cmp);
 	ll S=0;
 	for(int i=1;i<=m;i++){
