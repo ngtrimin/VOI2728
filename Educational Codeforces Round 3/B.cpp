@@ -45,5 +45,13 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n>>m;
+    umap<ll,ll>f;
+    ll ans=0;
+   	for(int i=1;i<=n;i++){
+   		cin>>a[i];
+   		for(int j=1;j<=m;j++){
+   			if(j!=a[i]&&f.find(j)!=f.end())ans+=f[j];
+   		}
+   	}
 }
