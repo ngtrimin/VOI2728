@@ -62,7 +62,7 @@ void dfs(int u,int p){
 		if(v==p)continue;
 		dfs(v,u);
 		sz[u]+=sz[v];
-		if(sz[v]>sz[big[u]]){
+		if(big[v]==-1||(sz[v]>sz[big[u]])){
 			big[u]=v;
 		}
 	}
@@ -103,6 +103,6 @@ signed main(){
     	adj[v].pb(u);
     }
     dfs(1,0);
-    // dfs2(1,0,1);
+    dfs2(1,0,1);
     for(int i=1;i<=n;i++)cout<<ans[i]<<' ';
 }
