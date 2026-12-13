@@ -41,6 +41,18 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n;
+ll a[MaxN+1];
+vector<ll>adj[MaxN+1];
+ll sum=0,mx=0;
+ll cnt[MaxN+1];
+ll tin[MaxN+1],tout[MaxN+1],timer=0;
+ll sz[MaxN+1];
+ll big[MaxN+1];
+ll pos[MaxN+1];
+ll ans[MaxN+1];
+
+
 void dfs(int u,int p){
 	tin[u]=++timer;
 	pos[timer]=u;
@@ -92,5 +104,5 @@ signed main(){
     }
     dfs(1,1);
     dfs(1,1,1);
-
+    for(int i=1;i<=n;i++)cout<<ans[i]<<' ';
 }
