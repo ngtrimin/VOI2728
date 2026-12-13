@@ -85,7 +85,7 @@ void dfs2(int u,int p,bool keep){
 	for(int v : adj[u])if(v!=p&&v!=big[u])for(int t=tin[v];t<=tout[v];t++)add(a[pos[t]]);
 	ans[u]=sum;
 	if(!keep){
-		for(int t=tin[u];t<=tout[u];t++)a[pos[t]]--;
+		for(int t=tin[u];t<=tout[u];t++)cnt[a[pos[t]]]--;
 		mx=0,sum=0;
 	}
 }
