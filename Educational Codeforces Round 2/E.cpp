@@ -62,7 +62,7 @@ void dfs(int u,int p){
 		if(v==p)continue;
 		dfs(v,u);
 		sz[u]+=sz[v];
-		if(big[v]==-1||sz[v]>sz[big[u]]){
+		if(big[u]==-1||sz[v]>sz[big[u]]){
 			big[u]=v;
 		}
 	}
