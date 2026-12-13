@@ -66,8 +66,11 @@ void add(int col){
 	else if(cnt[col]==mx)sum+=col;
 }
 
-void dfs(int u,int p,bool keep){
-	for(int v : adj[u])dfs(v,u,0);
+void dfs2(int u,int p,bool keep){
+	for(int v : adj[u])if(v!=p&&v!=big[u])dfs2(v,u,0);
+	if(big[u])dfs2(big[u],u,1);
+	add(c[u]);
+	for(int v : adj[u])if(v!=p)
 }
 
 signed main(){
