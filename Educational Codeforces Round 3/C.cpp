@@ -55,6 +55,7 @@ signed main(){
     ll base=s/n;
     ll rem=s%n;
     ll ans=0;
+    sort(a+1,a+n+1);
     for(int i=1;i<=n-rem;i++){
     	ans+=abs(a[i]-base);
     }  
