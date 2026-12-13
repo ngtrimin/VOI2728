@@ -41,6 +41,9 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n,m;
+ll a[MaxN+1];
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
@@ -53,5 +56,7 @@ signed main(){
    		for(int j=1;j<=m;j++){
    			if(j!=a[i]&&f.find(j)!=f.end())ans+=f[j];
    		}
+   		f[a[i]]++;
    	}
+   	cout<<ans;
 }
