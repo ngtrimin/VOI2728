@@ -62,7 +62,7 @@ void tryX(int pos,int len,int sum,ll &G){
 		return;
 	}
 	for(int i=1;i<=k;i++){
-		tryX(pos+1,len+1,sum+i,G);
+		tryX(pos+1,len,sum+i,G);
 	}
 }
 
@@ -92,6 +92,7 @@ signed main(){
     		tryX(p[1],j,0,L);
     		tryY(p[1]+j,0,R);
     		ans=(ans%d+(L%d*R%d)%d)%d;
+    		j++;
     	}
     	ans=((ans%d)*exp(k,n-10))%d;
     	cout<<ans;
