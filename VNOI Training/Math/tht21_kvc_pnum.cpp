@@ -48,7 +48,7 @@ ll exp(ll a,ll b){
 	a%=d;
 	ll res=1;
 	while(b>0){
-		if(b%2==1)res=(res*b)%d;
+		if(b%2==1)res=(res*a)%d;
 		a=(a*a)%d;
 		b/=2;
 	}
