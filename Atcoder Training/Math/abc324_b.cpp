@@ -58,5 +58,9 @@ signed main(){
             return 0;
         }
     }
+    if(n>1){
+        cout<<"NO";
+        return 0;
+    }
     cout<<"YES";
 }
