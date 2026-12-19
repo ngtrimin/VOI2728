@@ -52,12 +52,6 @@ signed main(){
             n/=i;
         }
     }
-    for(int i=3;i<=sqrt(n);i++){
-        if(n%i==0){
-            cout<<"NO";
-            return 0;
-        }
-    }
     if(n>1){
         cout<<"NO";
         return 0;
