@@ -45,5 +45,9 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    ll n;
+    cin>>n;
+    for(int i=2;i<=sqrt(n);i++){
+
+    }
 }
