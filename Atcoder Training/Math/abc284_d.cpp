@@ -62,7 +62,7 @@ signed main(){
     	ll n;
     	cin>>n;
     	for(ll i=2;i<1000000;i++){
-    		if(n%(i*i)==0){
+    		if(p[i]&&n%(i*i)==0){
     			cout<<i<<' ';
     			n/=(i*i);
     		}
