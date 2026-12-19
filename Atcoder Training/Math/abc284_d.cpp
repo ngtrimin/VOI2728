@@ -52,7 +52,7 @@ void make(){
 	for(int i=1000000-1;i>=0;i--){
 		if(p[i]){
 			cout<<i*i-9e8;
-			return 0;
+			return;
 		}
 	}
 }
