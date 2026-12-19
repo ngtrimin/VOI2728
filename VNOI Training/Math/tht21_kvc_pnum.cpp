@@ -41,9 +41,26 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll exp(ll a,ll b){
+	a%=d;
+	ll res=1;
+	while(b>0){
+		if(b%2==1)res=(res*b)%d;
+		a=(a*a)%d;
+		b/=2;
+	}
+	return res%d;
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n>>k>>m>>d;
+    for(int i=1;i<=m;i++)cin>>p[i];
+    if(m==1){
+    	for(int i=1;i<=90;i++){
+    		tryX(p[1],i)
+    	}
+    }
 }
