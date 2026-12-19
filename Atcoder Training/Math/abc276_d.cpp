@@ -51,7 +51,13 @@ signed main(){
 	for(int i=2;i<=n;i++)g=__gcd(a[i],g);
 	ll p2=0;
 	ll p3=0;
+	ll d=g;
 	for(int i=2;i<=3;i++){
-
+		while(g%i==0){
+			if(i==2)p2++;
+			if(i==3)p3++;
+			g/=i;
+		}
 	}
+
 }
