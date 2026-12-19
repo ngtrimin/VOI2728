@@ -48,6 +48,10 @@ signed main(){
     ll n;
     cin>>n;
     for(int i=2;i<=sqrt(n);i++){
-
+        if(n%i&&!(i==2||i==3)){
+            cout<<"NO";
+            return 0;
+        }
     }
+    cout<<"YES";
 }
