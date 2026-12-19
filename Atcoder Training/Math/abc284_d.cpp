@@ -52,7 +52,7 @@ void make(){
 	for(int i=1000000-1;i>=0;i--){
 		if(p[i]){
 			cout<<i<<'\n';
-			cout<<i*i-900000000;
+			cout<<i*i;
 			return;
 		}
 	}
