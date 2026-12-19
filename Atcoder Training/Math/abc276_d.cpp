@@ -59,5 +59,13 @@ signed main(){
 			g/=i;
 		}
 	}
-
+	for(int i=1;i<=n;i++){
+		ll v2=0;
+		ll v3=0;
+		for(int j=2;j<=3;j++){
+			while(a[i]%j==0){
+				if(i==2)
+			}
+		}
+	}
 }
