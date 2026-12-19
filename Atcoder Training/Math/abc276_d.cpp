@@ -67,8 +67,8 @@ signed main(){
 		ll v3=0;
 		for(int j=2;j<=3;j++){
 			while(a[i]%j==0){
-				if(i==2)v2++;
-				if(i==3)v3++;
+				if(j==2)v2++;
+				if(j==3)v3++;
 				a[i]/=j;
 			}
 		}
