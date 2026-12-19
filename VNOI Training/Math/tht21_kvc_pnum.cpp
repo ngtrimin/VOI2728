@@ -55,7 +55,7 @@ ll exp(ll a,ll b){
 	return res%d;
 }
 
-void tryX(int pos,int len,int sum,int &G){
+void tryX(int pos,int len,int sum,ll &G){
 	if(sum>10)return;
 	if(pos>p[1]+len-1){
 		if(sum==10)G++;
@@ -66,7 +66,7 @@ void tryX(int pos,int len,int sum,int &G){
 	}
 }
 
-void tryY(int pos,int sum,int &G){
+void tryY(int pos,int sum,ll &G){
 	if(sum>10)return;
 	if(pos>p[1]+9){
 		if(sum==10)G++;
