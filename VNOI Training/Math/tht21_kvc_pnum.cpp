@@ -52,10 +52,16 @@ ll exp(ll a,ll b){
 	return res%d;
 }
 
-void tryX(int pos,int len,int sum){
+void tryX(int pos,int len,int sum,int &G){
 	if(sum>10)return;
 	if(pos>p[1]+j-1){
-
+		if(sum==10){
+			G++;
+			return;
+		}
+	}
+	for(int i=1;i<=k;i++){
+		tryX(pos+1,len+1,sum+i,G);
 	}
 }
 
