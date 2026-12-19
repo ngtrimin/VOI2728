@@ -65,7 +65,7 @@ signed main(){
     		if(n%i==0&&p[i]){
     			ll j=n/i;
     			ll sq=sqrtl(j);
-    			if(sq*sq==j&&p[sq]){
+    			if(sq*sq==j){
     				cout<<sq<<' '<<i<<'\n';
     				break;
     			}
