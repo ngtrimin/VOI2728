@@ -67,7 +67,7 @@ void tryX(int pos,int len,int sum,int &G){
 }
 
 void tryY(int pos,int len,int sum,int &G){
-	if(sum>10||len>10-j)return;
+	if(sum>10)return;
 	if(pos>p[1]+9){
 		if(sum==10)G++;
 		return;
