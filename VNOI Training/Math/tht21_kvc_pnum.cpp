@@ -83,7 +83,7 @@ signed main(){
     if(m==1){
     	int j=0;
     	ll ans=0;
-    	while(p[1]+j-1<=5){
+    	while(j<=5){
     		ll L=0;
     		ll R=0;
     		tryX(p[1],j,0,L);
