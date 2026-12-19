@@ -41,6 +41,9 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll p[MaxN+1];
+ll n,k,m,d;
+
 ll exp(ll a,ll b){
 	a%=d;
 	ll res=1;
