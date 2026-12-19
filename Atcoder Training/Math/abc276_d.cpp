@@ -79,4 +79,5 @@ signed main(){
 			ans+=(v3-p3);
 		}
 	}
+	cout<<ans;
 }
