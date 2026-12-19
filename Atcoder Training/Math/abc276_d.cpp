@@ -41,6 +41,9 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n;
+ll a[MaxN+1];
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
@@ -51,7 +54,6 @@ signed main(){
 	for(int i=2;i<=n;i++)g=__gcd(a[i],g);
 	ll p2=0;
 	ll p3=0;
-	ll d=g;
 	for(int i=2;i<=3;i++){
 		while(g%i==0){
 			if(i==2)p2++;
