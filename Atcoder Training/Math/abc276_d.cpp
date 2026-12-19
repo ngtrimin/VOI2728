@@ -45,5 +45,13 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n;
+    for(int i=1;i<=n;i++)cin>>a[i];
+    ll g=a[1];
+	for(int i=2;i<=n;i++)g=__gcd(a[i],g);
+	ll p2=0;
+	ll p3=0;
+	for(int i=2;i<=3;i++){
+
+	}
 }
