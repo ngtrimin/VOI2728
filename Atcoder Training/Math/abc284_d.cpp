@@ -41,6 +41,8 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+bool p[MaxN+1];
+
 void make(){
 	memset(p,true,sizeof p);
 	p[0]=p[1]=false;
