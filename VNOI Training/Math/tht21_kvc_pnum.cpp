@@ -56,8 +56,8 @@ ll exp(ll a,ll b){
 }
 
 void tryX(int pos,int len,int sum,int &G){
-	if(sum>10||len>j)return;
-	if(pos>p[1]+j-1){
+	if(sum>10)return;
+	if(pos>p[1]+len-1){
 		if(sum==10)G++;
 		return;
 	}
