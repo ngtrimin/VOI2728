@@ -66,14 +66,14 @@ void tryX(int pos,int len,int sum,int &G){
 	}
 }
 
-void tryY(int pos,int len,int sum,int &G){
+void tryY(int pos,int sum,int &G){
 	if(sum>10)return;
 	if(pos>p[1]+9){
 		if(sum==10)G++;
 		return;
 	}
 	for(int i=1;i<=k;i++){
-		tryY(pos+1,len+1,sum+i,G);
+		tryY(pos+1,sum+i,G);
 	}
 }
 
@@ -90,7 +90,7 @@ signed main(){
     		ll L=0;
     		ll R=0;
     		tryX(p[1],j,0,L);
-    		tryY(p[1]+j,10-j,0,R);
+    		tryY(p[1]+j,0,R);
     		ans=(ans%d+(L%d*R%d)%d)%d;
     	}
     	ans=((ans%d)*exp(k,n-10))%d;
