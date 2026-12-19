@@ -62,11 +62,14 @@ signed main(){
     	ll n;
     	cin>>n;
     	for(ll i=2;i<1000000;i++){
-    		if(p[i]&&n%(i*i)==0){
-    			cout<<i<<' ';
-    			n/=(i*i);
+    		if(n%i==0&&p[i]){
+    			ll j=n/p[i];
+    			ll sq=sqrt(j);
+    			if(sq*sq==j){
+    				cout<<sq<<' '<<i<<'\n';
+    				break;
+    			}
     		}
     	}
-    	cout<<n<<'\n';
     }
 }
