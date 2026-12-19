@@ -61,6 +61,5 @@ signed main(){
     	if(n>1)f[n]++;
     	if(f.size()==2)cout<<"No\n";
     	else cout<<"Yes\n";
-    	cout<<"YES";
     }
 }
