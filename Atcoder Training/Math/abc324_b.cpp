@@ -53,8 +53,8 @@ signed main(){
         }
     }
     if(n>1){
-        cout<<"NO";
+        cout<<"No";
         return 0;
     }
-    cout<<"YES";
+    cout<<"Yes";
 }
