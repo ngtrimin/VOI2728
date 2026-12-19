@@ -49,13 +49,6 @@ void make(){
 	for(int i=2;i*i<1000000;i++){
 		if(p[i])for(int j=i*i;j<1000000;j+=i)p[j]=false;
 	}
-	for(ll i=1000000-1;i>=0;i--){
-		if(p[i]){
-			cout<<i<<'\n';
-			cout<<1LL*i*i-9e8;
-			return;
-		}
-	}
 }
 
 signed main(){
@@ -63,7 +56,6 @@ signed main(){
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
     make();
-
     ll t;
     cin>>t;
     while(t--){
