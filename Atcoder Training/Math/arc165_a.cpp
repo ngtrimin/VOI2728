@@ -51,7 +51,7 @@ signed main(){
     	ll n;
     	cin>>n;
     	umap<ll,ll>f;
-    	for(int i=1;i<=sqrt(n);i++){
+    	for(int i=2;i<=sqrt(n);i++){
     		while(n%i==0){
     			f[i]++;
     			n/=i;
