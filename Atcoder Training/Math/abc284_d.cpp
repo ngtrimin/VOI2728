@@ -49,10 +49,10 @@ void make(){
 	for(int i=2;i*i<1000000;i++){
 		if(p[i])for(int j=i*i;j<1000000;j+=i)p[j]=false;
 	}
-	for(int i=1000000-1;i>=0;i--){
+	for(ll i=1000000-1;i>=0;i--){
 		if(p[i]){
 			cout<<i<<'\n';
-			cout<<1LL*i*i;
+			cout<<1LL*i*i-9e8;
 			return;
 		}
 	}
