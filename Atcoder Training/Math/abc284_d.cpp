@@ -36,7 +36,7 @@ using namespace std;
 #define NAME "TASK"
 typedef vector<ll> bignum;
 
-const ll MaxN=1e6+5;
+const ll MaxN=2100005+5;
 const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
@@ -46,8 +46,8 @@ bool p[MaxN+1];
 void make(){
 	memset(p,true,sizeof p);
 	p[0]=p[1]=false;
-	for(int i=2;i*i<1000000;i++){
-		if(p[i])for(int j=i*i;j<1000000;j+=i)p[j]=false;
+	for(int i=2;i*i<2100005;i++){
+		if(p[i])for(int j=i*i;j<2100005;j+=i)p[j]=false;
 	}
 }
 
@@ -61,7 +61,7 @@ signed main(){
     while(t--){
     	ll n;
     	cin>>n;
-    	for(ll i=2;i<1000000;i++){
+    	for(ll i=2;i<2100005;i++){
     		if(n%i==0&&p[i]){
     			if(n%(i*i)==0){
                 	cout<<i<<' '<<n/(i*i)<<'\n';
