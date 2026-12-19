@@ -88,7 +88,8 @@ signed main(){
     		ll R=0;
     		tryX(p[1],j,0,L);
     		tryY(p[1]+j,10-j,0,R);
-    		ans+=L*R;
+    		ans=(ans%d+(L%d*R%d)%d)%d;
     	}
+    	ans=((ans%d)*exp(k,n-10))%d;
     }
 }
