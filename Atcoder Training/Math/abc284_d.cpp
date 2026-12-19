@@ -63,7 +63,7 @@ signed main(){
     	cin>>n;
     	for(ll i=2;i<1000000;i++){
     		if(n%i==0&&p[i]){
-    			ll j=n/p[i];
+    			ll j=n/i;
     			ll sq=sqrtl(j);
     			if(sq*sq==j&&p[sq]){
     				cout<<sq<<' '<<i<<'\n';
