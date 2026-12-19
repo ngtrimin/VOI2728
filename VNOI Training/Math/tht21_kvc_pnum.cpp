@@ -52,6 +52,13 @@ ll exp(ll a,ll b){
 	return res%d;
 }
 
+void tryX(int pos,int len,int sum){
+	if(sum>10)return;
+	if(pos>p[1]+j-1){
+
+	}
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
@@ -59,8 +66,14 @@ signed main(){
     cin>>n>>k>>m>>d;
     for(int i=1;i<=m;i++)cin>>p[i];
     if(m==1){
-    	for(int i=1;i<=90;i++){
-    		tryX(p[1],i)
+    	int j=0;
+    	ll ans=0;
+    	while(p[1]+j-1<=5){
+    		ll L=0;
+    		ll R=0;
+    		tryX(p[1],j,0,L);
+    		tryY(p[1]+j,10-j,0,R);
+    		ans+=L*R;
     	}
     }
 }
