@@ -51,15 +51,16 @@ signed main(){
     	ll n;
     	cin>>n;
     	umap<ll,ll>f;
+    	f[1]=1;
     	for(int i=2;i<=sqrt(n);i++){
     		while(n%i==0){
     			f[i]++;
     			n/=i;
     		}
     	}
-    	// if(n>1)f[n]++;
-    	// if(f.size()==2)cout<<"No\n";
-    	// else cout<<"Yes\n";
+    	if(n>1)f[n]++;
+    	if(f.size()==2)cout<<"No\n";
+    	else cout<<"Yes\n";
     	cout<<"YES";
     }
 }
