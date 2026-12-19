@@ -63,7 +63,16 @@ void tryX(int pos,int len,int sum,int &G){
 	}
 }
 
-void tryY(int )
+void tryY(int pos,int len,int sum,int &G){
+	if(sum>10||len>10-j)return;
+	if(pos>p[1]+9){
+		if(sum==10)G++;
+		return;
+	}
+	for(int i=1;i<=k;i++){
+		tryY(pos+1,len+1,sum+i,G);
+	}
+}
 
 signed main(){
     ntm;
