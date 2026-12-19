@@ -80,7 +80,6 @@ signed main(){
     freopen(NAME".out","w",stdout);
     cin>>n>>k>>m>>d;
     for(int i=1;i<=m;i++)cin>>p[i];
-    if(m==1){
     	int j=0;
     	ll ans=0;
     	while(j<=5){
@@ -91,5 +90,5 @@ signed main(){
     		ans=(ans%d+(L%d*R%d)%d)%d;
     	}
     	ans=((ans%d)*exp(k,n-10))%d;
-    }
+    	cout<<ans;
 }
