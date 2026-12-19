@@ -67,6 +67,6 @@ signed main(){
     			n/=(i*i);
     		}
     	}
-    	cout<<n;
+    	cout<<n<<'\n';
     }
 }
