@@ -48,7 +48,12 @@ signed main(){
     ll n;
     cin>>n;
     for(int i=2;i<=3;i++){
-        if(n%i&&!(i==2||i==3)){
+        while(n%i==0){
+            n/=i;
+        }
+    }
+    for(int i=3;i<=sqrt(n);i++){
+        if(n%i==0){
             cout<<"NO";
             return 0;
         }
