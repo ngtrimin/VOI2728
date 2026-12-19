@@ -61,8 +61,12 @@ signed main(){
     while(t--){
     	ll n;
     	cin>>n;
-    	for(int i=2;i<1000000;i++){
-
+    	for(ll i=2;i<1000000;i++){
+    		if(n%(i*i)==0){
+    			cout<<i<<' ';
+    			n/=(i*i);
+    		}
     	}
+    	cout<<n;
     }
 }
