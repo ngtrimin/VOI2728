@@ -63,7 +63,6 @@ signed main(){
 	for(int i=1;i<=n;i++){
 		ll v2=0;
 		ll v3=0;
-		ll pre=a[i];
 		for(int j=2;j<=3;j++){
 			while(a[i]%j==0){
 				if(i==2)v2++;
@@ -71,6 +70,13 @@ signed main(){
 				a[i]/=j;
 			}
 		}
-
+		if((v2-p2<0)||(v3-p3<0)||(a[i]!=g)){
+			cout<<-1;
+			return 0;
+		}
+		else{
+			ans+=(v2-p2);
+			ans+=(v3-p3);
+		}
 	}
 }
