@@ -85,4 +85,11 @@ signed main(){
     		cout<<ans%d;
     	}
     }
+    else{
+    	umap<int,ll>f;
+    	f[0][0]=1;
+    	for(int i=1;i<=n;i++){
+    		for(auto)
+    	}
+    }
 }
