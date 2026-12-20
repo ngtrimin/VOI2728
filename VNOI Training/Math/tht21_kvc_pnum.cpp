@@ -74,12 +74,12 @@ signed main(){
     }
     if(m==1)cout<<((dp[10][20]%d)*exp(k,n-10))%d;
     else if(m==2){
-    	int d=p[2]-p[1];
+    	ll D=p[2]-p[1];
     	if(d>=10)cout<<(((dp[10][20]%d)*(dp[10][20]%d)%d)*exp(k,n-2*10))%d;
     	else{
     		ll ans=0;
     		for(int t=0;t<=20;t++){
-    			ans=(ans%d+((dp[d][20-t]%d)*(dp[d][20-t]%d)*(dp[10-d][t]%d))%d)%d;
+    			ans=(ans%d+((dp[D][20-t]%d)*(dp[D][20-t]%d)*(dp[10-D][t]%d))%d)%d;
     		}
     		ans=((ans%d)*exp(k,n-10-d))%d;
     		cout<<ans%d;
