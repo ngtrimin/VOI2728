@@ -63,7 +63,7 @@ signed main(){
     freopen(NAME".out","w",stdout);
     cin>>n>>k>>m>>d;
     for(int i=1;i<=m;i++)cin>>p[i];
-    for(int i=1;i<=k;i++)dp[1][i]=1%d;
+   	for(int i=1;i<=k;i++)dp[1][i]=1%d;
     for(int i=2;i<=10;i++){
     	for(int s=0;s<=20;s++){
     		for(int x=1;x<=k&&x<=s;x++){
@@ -74,7 +74,7 @@ signed main(){
     }
     if(m==1)cout<<((dp[10][20]%d)*exp(k,n-10))%d;
     else if(m==2){
-    	int g=p[2]-p[1];
+    	ll g=p[2]-p[1];
     	if(g>=10)cout<<(((dp[10][20]%d)*(dp[10][20]%d)%d)*exp(k,n-2*10))%d;
     	else{
     		ll ans=0;
