@@ -105,9 +105,10 @@ signed main(){
     					}
     					if(rem>0)nmask|=(s<<st);
     				}
-    				if(ok)dp[i][nmask]=(dp[i][nmask]+it.se)%d;
+    				if(ok)f[i][nmask]=(f[i][nmask]+it.se)%d;
     			}
     		}
     	}
+    	cout<<f[n][0]%d;
     }
 }
