@@ -87,7 +87,7 @@ signed main(){
     // }
     	f[0][0]=1;
     	for(int i=1;i<=n;i++){
-    		for(auto &it : f[i]){
+    		for(auto &it : f[i-1]){
     			ll mask=it.fi;
     			for(int x=1;x<=k;x++){
     				bool ok=true;
