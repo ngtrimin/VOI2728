@@ -41,6 +41,18 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+
+ll exp(ll a,ll b){
+	a%=d;
+	ll res=1;
+	while(b>0){
+		if(b%2==1)res=((res%d)*(a%d))%d;
+		a=((a%d)*(a%d))%d;
+		b/=2;
+	}
+	return res%d;
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
@@ -56,5 +68,5 @@ signed main(){
     		}
     	}
     }
-    if(m==1)
+    if(m==1)cout<<((dp[10][20]%d)*exp(k,n-10))%d;
 }
