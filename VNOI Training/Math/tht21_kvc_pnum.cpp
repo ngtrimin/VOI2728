@@ -92,7 +92,7 @@ signed main(){
     		for(auto &mask : f[i]){
     			for(int x=1;x<=k;x++){
     				bool ok=true;
-    				ll nmask=mask;
+    				ll nmask=0;
     				for(int j=1;j<=m;j++){
     					if(i<p[j]||i>p[j]+9)continue;
     					ll st=5*(j-1);
