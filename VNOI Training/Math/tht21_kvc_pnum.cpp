@@ -43,7 +43,7 @@ const ll LOG=30;
 
 ll n,k,m,d;
 ll dp[60+5][9*(60+5)+5];
-
+ll p[MaxN+5];
 
 
 ll exp(ll a,ll b){
