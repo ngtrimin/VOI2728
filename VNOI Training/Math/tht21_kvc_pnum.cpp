@@ -50,7 +50,7 @@ signed main(){
     for(int i=1;i<=k;i++)dp[1][i]=i;
     for(int i=2;i<=10;i++){
     	for(int s=0;s<=20;s++){
-    		for(int x=1;x<=k;x++){
+    		for(int x=1;x<=k&&x<=s;x++){
     			if(s-x<0||dp[i-1][s-x]==0)continue;
     			dp[i][s]=(dp[i][s]+dp[i-1][s-x])%d;
     		}
