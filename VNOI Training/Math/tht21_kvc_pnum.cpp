@@ -86,7 +86,6 @@ signed main(){
     	}
     }
     else{
-
     	f[0][0]=1;
     	for(int i=1;i<=n;i++){
     		for(auto &it : f[i]){
