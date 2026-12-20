@@ -41,57 +41,19 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
-ll p[MaxN+1];
-ll n,k,m,d;
-
-ll exp(ll a,ll b){
-	a%=d;
-	ll res=1;
-	while(b>0){
-		if(b%2==1)res=(res*a)%d;
-		a=(a*a)%d;
-		b/=2;
-	}
-	return res%d;
-}
-
-void tryX(int pos,int len,int sum,ll &G){
-	if(sum>10)return;
-	if(pos>p[1]+len-1){
-		if(sum==10)G++;
-		return;
-	}
-	for(int i=1;i<=k;i++){
-		tryX(pos+1,len,sum+i,G);
-	}
-}
-
-void tryY(int pos,int sum,ll &G){
-	if(sum>10)return;
-	if(pos>p[1]+9){
-		if(sum==10)G++;
-		return;
-	}
-	for(int i=1;i<=k;i++){
-		tryY(pos+1,sum+i,G);
-	}
-}
-
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
     cin>>n>>k>>m>>d;
     for(int i=1;i<=m;i++)cin>>p[i];
-        if(m==1){
-    	ll ans=0;
-    	for(int s=5;s<=15;s++){
-    		ll L=0,R=0;
-    		tryX(1,5,0,s,L);
-    		tryX(1,5,0,20-s,R);
-    		ans=(ans+(L%d)*(R%d))%d;
+    dp[1][1]=1;
+    for(int i=1;i<=10;i++){
+    	for(int s=0;s<=20;s++){
+    		for(int x=1;x<=k;x++){
+    			dp[i][s]=(dp[i][s]+dp[i-1][s-x])%d;
+    		}
     	}
-    	ans=ans*exp(k,n-10)%d;
-    	cout<<ans;
     }
+    if(m==1)
 }
