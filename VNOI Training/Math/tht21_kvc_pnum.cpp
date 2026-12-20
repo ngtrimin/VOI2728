@@ -72,20 +72,19 @@ signed main(){
     		}
     	}
     }
-    if(m==1)cout<<((dp[10][20]%d)*exp(k,n-10))%d;
-    else if(m==2){
-    	ll g=p[2]-p[1];
-    	if(g>=10)cout<<(((dp[10][20]%d)*(dp[10][20]%d)%d)*exp(k,n-2*10))%d;
-    	else{
-    		ll ans=0;
-    		for(int t=0;t<=20;t++){
-    			ans=(ans+dp[g][20-t]*dp[g][20-t]%d*dp[10-g][t])%d;
-    		}
-    		ans=((ans%d)*exp(k,n-10-g))%d;
-    		cout<<ans%d;
-    	}
-    }
-    else{
+    // if(m==1)cout<<((dp[10][20]%d)*exp(k,n-10))%d;
+    // else if(m==2){
+    // 	ll g=p[2]-p[1];
+    // 	if(g>=10)cout<<(((dp[10][20]%d)*(dp[10][20]%d)%d)*exp(k,n-2*10))%d;
+    // 	else{
+    // 		ll ans=0;
+    // 		for(int t=0;t<=20;t++){
+    // 			ans=(ans+dp[g][20-t]*dp[g][20-t]%d*dp[10-g][t])%d;
+    // 		}
+    // 		ans=((ans%d)*exp(k,n-10-g))%d;
+    // 		cout<<ans%d;
+    // 	}
+    // }
     	f[0][0]=1;
     	for(int i=1;i<=n;i++){
     		for(auto &it : f[i]){
@@ -109,5 +108,4 @@ signed main(){
     		}
     	}
     	cout<<f[n][0]%d;
-    }
 }
