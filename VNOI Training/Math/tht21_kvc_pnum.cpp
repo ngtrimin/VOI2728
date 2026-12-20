@@ -44,7 +44,7 @@ const ll LOG=30;
 ll n,k,m,d;
 ll dp[60+5][9*(60+5)+5];
 ll p[MaxN+5];
-umap<int,ll>f[60+5];
+umap<ll,ll>f[60+5];
 
 ll exp(ll a,ll b){
 	a%=d;
@@ -89,7 +89,8 @@ signed main(){
 
     	f[0][0]=1;
     	for(int i=1;i<=n;i++){
-    		for(auto &mask : f[i]){
+    		for(auto &it : f[i]){
+    			ll mask=it.fi;
     			for(int x=1;x<=k;x++){
     				bool ok=true;
     				ll nmask=0;
@@ -104,6 +105,7 @@ signed main(){
     					}
     					if(rem>0)nmask|=(s<<st);
     				}
+    				if(ok)dp[i][nmask]=(dp[i][nmask]+it.se)%d;
     			}
     		}
     	}
