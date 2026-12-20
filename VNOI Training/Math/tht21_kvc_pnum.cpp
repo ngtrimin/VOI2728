@@ -81,7 +81,7 @@ signed main(){
     		for(int t=0;t<=20;t++){
     			ans=(ans%d+((dp[D][20-t]%d)*(dp[D][20-t]%d)*(dp[10-D][t]%d))%d)%d;
     		}
-    		ans=((ans%d)*exp(k,n-10-d))%d;
+    		ans=((ans%d)*exp(k,n-10-D))%d;
     		cout<<ans%d;
     	}
     }
