@@ -47,7 +47,7 @@ signed main(){
     freopen(NAME".out","w",stdout);
     cin>>n>>k>>m>>d;
     for(int i=1;i<=m;i++)cin>>p[i];
-    dp[1][1]=1;
+    for(int i=1;i<=k;i++)dp[1][i]=i;
     for(int i=1;i<=10;i++){
     	for(int s=0;s<=20;s++){
     		for(int x=1;x<=k;x++){
