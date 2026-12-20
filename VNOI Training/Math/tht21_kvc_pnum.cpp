@@ -44,7 +44,7 @@ const ll LOG=30;
 ll n,k,m,d;
 ll dp[60+5][9*(60+5)+5];
 ll p[MaxN+5];
-umap<int,ll>f[MaxN+1];
+umap<int,ll>f[60+5];
 
 ll exp(ll a,ll b){
 	a%=d;
