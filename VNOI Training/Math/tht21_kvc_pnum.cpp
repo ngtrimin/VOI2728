@@ -83,18 +83,15 @@ signed main(){
     freopen(NAME".out","w",stdout);
     cin>>n>>k>>m>>d;
     for(int i=1;i<=m;i++)cin>>p[i];
-    if(m==1){
-    	int j=0;
+        if(m==1){
     	ll ans=0;
-    	while(j<=5){
-    		ll L=0;
-    		ll R=0;
-    		tryX(p[1],j,0,L);
-    		tryY(p[1]+j,0,R);
-    		ans=(ans%d+(L%d*R%d)%d)%d;
-    		j++;
+    	for(int s=5;s<=15;s++){
+    		ll L=0,R=0;
+    		tryX(1,5,0,s,L);
+    		tryX(1,5,0,20-s,R);
+    		ans=(ans+(L%d)*(R%d))%d;
     	}
-    	ans=((ans%d)*exp(k,n-10))%d;
+    	ans=ans*exp(k,n-10)%d;
     	cout<<ans;
     }
 }
