@@ -89,7 +89,14 @@ signed main(){
 
     	f[0][0]=1;
     	for(int i=1;i<=n;i++){
-    		for(auto)
+    		for(auto &mask : f[i]){
+    			for(int x=1;x<=k;x++){
+    				for(int j=1;j<=m;j++){
+    					if(i<p[j]||i>p[j]+9)continue;
+    					
+    				}
+    			}
+    		}
     	}
     }
 }
