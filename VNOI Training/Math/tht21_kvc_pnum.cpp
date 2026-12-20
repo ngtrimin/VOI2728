@@ -91,10 +91,17 @@ signed main(){
     	for(int i=1;i<=n;i++){
     		for(auto &mask : f[i]){
     			for(int x=1;x<=k;x++){
+    				bool ok=true;
     				for(int j=1;j<=m;j++){
     					if(i<p[j]||i>p[j]+9)continue;
     					ll st=5*(j-1);
-    					
+    					ll s=(mask>>st&31)+x;
+    					ll rem=p[j]+9-i;
+    					if(s+rem>20||s+rem*k<20){
+    						ok=false;
+    						break;
+    					}
+    					if(rem>0)nmask|=(s<<st);
     				}
     			}
     		}
