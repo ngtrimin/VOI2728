@@ -63,8 +63,8 @@ signed main(){
     }
     for(int i=2;i<=m;i++){
     	int j=p[i-1];
-    	while(j!=0&&t[i]!=t[j])j=p[j];
-    	if(t[i]==t[j])j++;
+    	while(j!=0&&t[i]!=t[j+1])j=p[j];
+    	if(t[i]==t[j+1])j++;
     	p[i]=j;
     }
     for(int i=0;i<m;i++){
