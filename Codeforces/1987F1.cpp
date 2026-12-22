@@ -67,7 +67,8 @@ void update(int id,int tl,int tr,int l,int r,ll v){
 	push(id,tl,tr);
 	if(tl>r||tr<l)return;
 	if(l<=tl&&tr<=r){
-
+		lazy[id]+=v;
+		push(id,tl,tr);
 	}
 }
 
