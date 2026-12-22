@@ -90,4 +90,6 @@ signed main(){
     		}
     	}
     }
+    ll ans=0;
+    for(int j=0;j<m;j++)
 }
