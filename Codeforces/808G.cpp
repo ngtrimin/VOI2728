@@ -45,7 +45,7 @@ ll p[MaxN+1];
 ll nxt[MaxN+1][29];
 ll add[MaxN+1][29];
 string s,t;
-ll dp[MaxN+1];
+ll dp[2][MaxN+1];
 
 signed main(){
     ntm;
@@ -82,7 +82,6 @@ signed main(){
     		nxt[i][c]=j;
     	}
     }
-    vector<vector<ll>>dp(n+1,vector<ll>(m+1,-1));
     dp[0][0]=0;
     for(int i=1;i<=n;i++){
     	for(int j=0;j<m;j++){
