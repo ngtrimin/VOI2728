@@ -81,7 +81,7 @@ signed main(){
     		nxt[i][c]=j;
     	}
     }
-    vector<vector<ll>>dp(n,vector<ll>(m,-1));
+    vector<vector<ll>>dp(n+1,vector<ll>(m+1,-1));
     dp[0][0]=0;
     for(int i=1;i<=n;i++){
     	for(int j=0;j<m;j++){
