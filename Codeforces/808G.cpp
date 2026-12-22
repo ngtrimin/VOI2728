@@ -53,14 +53,15 @@ signed main(){
     s="#"+s;
     for(int i=2;i<=m;i++){
     	int j=p[i-1];
-    	while(j!=0&&s[i]!=s[j])j=p[j];
-    	if(s[i]==s[j])j++;
+    	while(j!=0&&t[i]!=t[j])j=p[j];
+    	if(t[i]==t[j])j++;
     	p[i]=j;
     }
-    for(int i=1;i<=m;i++){
+    for(int i=2;i<=m;i++){
     	for(int c=0;c<26;c++){
     		char ch=char(c+'a');
-
+    		int j=p[i-1];
+    		while(j!=0&&)
     	}
     }
 }
