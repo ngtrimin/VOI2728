@@ -76,7 +76,7 @@ signed main(){
     dp[0][0]=0;
     for(int i=1;i<=n;i++){
     	for(int j=0;j<m;j++){
-    		if(dp[i][j]==-1)continue;
+    		if(dp[i-1][j]==-1)continue;
     		if(s[i]=='?'){
     			for(int c=0;c<26;c++){
     				int k=nxt[j][c];
