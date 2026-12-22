@@ -77,8 +77,8 @@ void update(int id,int tl,int tr,int l,int r,ll v){
 		push(id,tl,tr);
 	}
 	int m=tl+(tr-tl)/2;
-	update(2*id,tl,m,l,r,v);
-	update(2*id+1,m+1,tr,l,r,v);
+	update(id<<2,tl,m,l,r,v);
+	update(id<<2|1,m+1,tr,l,r,v);
 	st[id]=st[id<<2]+st[id<<2|1];
 }
 
