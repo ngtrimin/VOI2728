@@ -114,6 +114,13 @@ signed main(){
 	    	}
 	    }
 	    build(1,1,n);
+	    for(int i=n;i>=1;i--){
+	    	int j=get(1,1,n,i);
+	    	if(a[i]==j){
+	    		ans++;
+	    		if(i+2<=n)update(1,1,n,i+2,n,-2);
+	    	}
+	    }
 	    cout<<ans<<'\n';
 	}
 }
