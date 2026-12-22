@@ -103,6 +103,7 @@ signed main(){
 	    for(int i=1;i<=n;i++){
 	    	cin>>a[i];
 	    	f[i]=i;
+	    	dq.push_back(a[i]);
 	    }
 	    build(1,1,n);
 	    ll g=0;
@@ -115,14 +116,6 @@ signed main(){
 	    }
 	    ll ans=g;
 	    g=0;
-	    build(1,1,n);
-	    for(int i=n;i>=1;i--){
-	    	int j=get(1,1,n,i);
-	    	if(a[i]==j){
-	    		g++;
-	    		if(i+2<=n)update(1,1,n,i+2,n,-2);
-	    	}
-	    }
-	    cout<<max(ans,g)<<'\n';
+	    
 	}
 }
