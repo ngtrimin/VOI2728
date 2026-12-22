@@ -103,4 +103,5 @@ signed main(){
     		if(i+2<=n)update(1,1,n,i+2,n,-2);
     	}
     }
+    cout<<ans;
 }
