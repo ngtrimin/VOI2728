@@ -57,6 +57,10 @@ signed main(){
     ll m=t.size();
     t="#"+t;
     s="#"+s;
+    if(m>n){
+    	cout<<0;
+    	return 0;
+    }
     for(int i=2;i<=m;i++){
     	int j=p[i-1];
     	while(j!=0&&t[i]!=t[j])j=p[j];
