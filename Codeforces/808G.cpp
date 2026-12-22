@@ -61,7 +61,9 @@ signed main(){
     	for(int c=0;c<26;c++){
     		char ch=char(c+'a');
     		int j=p[i-1];
-    		while(j!=0&&)
+    		while(j!=0&&t[j]!=ch){
+
+    		}
     	}
     }
 }
