@@ -52,6 +52,25 @@ void build(int id,int l,int r){
 	st[id]=st[id<<2]+st[id<<2+1];
 }
 
+void push(int id,int l,int r){
+	if(lazy[id]!=0){
+		if(l!=r){
+			lazy[id<<2]+=lazy[id];
+			lazy[id<<2+1]+=lazy[id];
+		}
+		st[id]+=lazy[id];
+		lazy[id]=0;
+	}
+}
+
+void update(int id,int tl,int tr,int l,int r,ll v){
+	push(id,tl,tr);
+	if(tl>r||tr<l)return;
+	if(l<=tl&&tr<=r){
+
+	}
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
