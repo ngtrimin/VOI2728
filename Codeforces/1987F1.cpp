@@ -100,6 +100,7 @@ signed main(){
     cin>>t;
     while(t--){
 	    cin>>n;
+	    deque<ll>dq;
 	    for(int i=1;i<=n;i++){
 	    	cin>>a[i];
 	    	f[i]=i;
