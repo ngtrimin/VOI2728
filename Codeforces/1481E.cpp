@@ -61,12 +61,11 @@ signed main(){
     }
     for(ll i=n;i>=1;i--){
     	dp[i]=dp[i+1];
-    	
+    	cf[a[i]]++;
     	if(i!=l[a[i]])dp[i]=max(dp[i],cf[a[i]]);
     	else{
     		dp[i]=max(dp[i],dp[r[a[i]]+1]+f[a[i]]);
     	}
-    	cf[a[i]]++;
     }
     cout<<n-dp[1];
 }
