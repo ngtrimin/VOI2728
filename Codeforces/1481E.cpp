@@ -41,6 +41,13 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n;
+ll a[MaxN+1];
+ll l[MaxN+1],r[MaxN+1];
+ll dp[MaxN+1];
+ll f[MaxN+1];
+ll cf[MaxN+1];
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
