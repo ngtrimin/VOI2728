@@ -62,7 +62,7 @@ signed main(){
     		char ch=char(c+'a');
     		int j=p[i-1];
     		while(j!=0&&t[j]!=ch){
-
+    			j=p[j];
     		}
     	}
     }
