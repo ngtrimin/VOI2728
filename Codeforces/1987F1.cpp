@@ -94,4 +94,6 @@ signed main(){
     	cin>>a[i];
     	f[i]=i;
     }
+    build(1,1,n);
+    
 }
