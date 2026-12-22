@@ -58,7 +58,7 @@ void push(int id,int l,int r){
 			lazy[id<<2]+=lazy[id];
 			lazy[id<<2+1]+=lazy[id];
 		}
-		st[id]+=lazy[id];
+		st[id]+=(r-l+1)*lazy[id];
 		lazy[id]=0;
 	}
 }
