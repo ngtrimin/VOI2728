@@ -82,7 +82,8 @@ signed main(){
     		nxt[i][c]=j;
     	}
     }
-    dp[0][0]=0;
+    memset(dp,-1,sizeof dp);
+	dp[0][0]=0;
     for(int i=1;i<=n;i++){
     	ll cur=i%2;
     	ll pre=(i-1)%2;
