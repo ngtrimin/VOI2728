@@ -60,7 +60,7 @@ signed main(){
     for(int i=2;i<=m;i++){
     	for(int c=0;c<26;c++){
     		char ch=char(c+'a');
-    		int j=p[i-1];
+    		int j=i;
     		while(j!=0&&t[j]!=ch){
     			j=p[j];
     		}
