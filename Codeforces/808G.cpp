@@ -65,7 +65,7 @@ signed main(){
     			j=p[j];
     		}
     		if(t[j+1]==ch)j++;
-    		if(j==m+1){
+    		if(j==m){
     			add[i][c]=1;
     			j=p[m];
     		}
