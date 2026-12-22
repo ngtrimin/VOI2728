@@ -53,13 +53,13 @@ signed main(){
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
     cin>>n;
-    for(int i=1;i<=n;i++){
+    for(ll i=1;i<=n;i++){
     	cin>>a[i];
     	l[a[i]]=min(l[a[i]],i);
     	r[a[i]]=max(r[a[i]],i);
     	f[a[i]]++;
     }
-    for(int i=n;i>=1;i--){
+    for(ll i=n;i>=1;i--){
     	dp[i]=dp[i+1];
     	cf[a[i]]++;
     	if(i!=l[a[i]])dp[i]=max(dp[i],cf[a[i]]);
