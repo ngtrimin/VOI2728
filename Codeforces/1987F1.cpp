@@ -93,19 +93,23 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    cin>>n;
-    for(int i=1;i<=n;i++){
-    	cin>>a[i];
-    	f[i]=i;
-    }
-    build(1,1,n);
-    ll ans=0;
-    for(int i=1;i<n;i++){
-    	int j=get(1,1,n,i);
-    	if(a[i]>j&&a[i]==j){
-    		ans++;
-    		if(i+2<=n)update(1,1,n,i+2,n,-2);
-    	}
-    }
-    cout<<ans;
+    ll t;
+    cin>>t;
+    while(t--){
+	    cin>>n;
+	    for(int i=1;i<=n;i++){
+	    	cin>>a[i];
+	    	f[i]=i;
+	    }
+	    build(1,1,n);
+	    ll ans=0;
+	    for(int i=1;i<n;i++){
+	    	int j=get(1,1,n,i);
+	    	if(a[i]>j&&a[i]==j){
+	    		ans++;
+	    		if(i+2<=n)update(1,1,n,i+2,n,-2);
+	    	}
+	    }
+	    cout<<ans;
+	}
 }
