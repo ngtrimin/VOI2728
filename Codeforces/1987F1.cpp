@@ -98,7 +98,8 @@ signed main(){
     ll ans=0;
     for(int i=1;i<=n;i++){
     	int j=get(1,1,n,i);
-    	if(a[i]>j&&a[i]-j==0){
+    	if(a[i]>j&&a[i]==j){
+    		ans++;
 
     	}
     }
