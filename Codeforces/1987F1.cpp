@@ -75,6 +75,7 @@ void update(int id,int tl,int tr,int l,int r,ll v){
 	if(l<=tl&&tr<=r){
 		lazy[id]+=v;
 		push(id,tl,tr);
+		return;
 	}
 	int m=tl+(tr-tl)/2;
 	update(id<<2,tl,m,l,r,v);
