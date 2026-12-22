@@ -107,7 +107,7 @@ signed main(){
 	    ll ans=0;
 	    for(int i=1;i<n;i++){
 	    	int j=get(1,1,n,i);
-	    	if(a[i]>j&&a[i]==j){
+	    	if(a[i]==j){
 	    		ans++;
 	    		if(i+2<=n)update(1,1,n,i+2,n,-2);
 	    	}
