@@ -70,6 +70,18 @@ void update(int id,int tl,int tr,int l,int r,ll v){
 		lazy[id]+=v;
 		push(id,tl,tr);
 	}
+	int m=tl+(tr-tl)/2;
+	update(id<<2,tl,m,tr,l,r,v);
+	update(id<<2+1,m+1,tr,l,r,v);
+	st[id]=st[id<<2]+st[id<<2+1];
+}
+
+ll get(int id,int l,int r,int pos){
+	if(l>r)return 0;
+	if(l==r)return st[id];
+	int m=l+(r-l)/2;
+	if(pos<=m)return get(id<<2,l,m,pos);
+	else return get(id<<2+1,m+1,r,pos);
 }
 
 signed main(){
