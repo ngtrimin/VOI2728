@@ -41,6 +41,13 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+void build(int id,int l,int r){
+	if(l==r){
+		st[id]=f[l];
+		return;
+	}
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
@@ -50,5 +57,4 @@ signed main(){
     	cin>>a[i];
     	f[i]=i;
     }
-    
 }
