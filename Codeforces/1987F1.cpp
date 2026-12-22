@@ -53,14 +53,14 @@ void build(int id,int l,int r){
 	int m=l+(r-l)/2;
 	build(id<<2,l,m);
 	build(id<<2+1,m+1,r);
-	st[id]=st[id<<2]+st[id<<2+1];
+	st[id]=st[id<<2]+st[(id<<2)+1];
 }
 
 void push(int id,int l,int r){
 	if(lazy[id]!=0){
 		if(l!=r){
 			lazy[id<<2]+=lazy[id];
-			lazy[id<<2+1]+=lazy[id];
+			lazy[(id<<2)+1]+=lazy[id];
 		}
 		st[id]+=(r-l+1)*lazy[id];
 		lazy[id]=0;
@@ -77,7 +77,7 @@ void update(int id,int tl,int tr,int l,int r,ll v){
 	int m=tl+(tr-tl)/2;
 	update(id<<2,tl,m,tr,l,r,v);
 	update(id<<2+1,m+1,tr,l,r,v);
-	st[id]=st[id<<2]+st[id<<2+1];
+	st[id]=st[id<<2]+st[(id<<2)+1];
 }
 
 ll get(int id,int l,int r,int pos){
@@ -86,7 +86,7 @@ ll get(int id,int l,int r,int pos){
 	if(l==r)return st[id];
 	int m=l+(r-l)/2;
 	if(pos<=m)return get(id<<2,l,m,pos);
-	else return get(id<<2+1,m+1,r,pos);
+	else return get((id<<2)+1,m+1,r,pos);
 }
 
 signed main(){
