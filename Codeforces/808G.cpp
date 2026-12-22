@@ -45,6 +45,7 @@ ll p[MaxN+1];
 ll nxt[MaxN+1][29];
 ll add[MaxN+1][29];
 string s,t;
+ll dp[MaxN+1];
 
 signed main(){
     ntm;
