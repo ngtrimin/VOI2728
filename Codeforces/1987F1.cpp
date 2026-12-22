@@ -50,4 +50,5 @@ signed main(){
     	cin>>a[i];
     	f[i]=i;
     }
+    
 }
