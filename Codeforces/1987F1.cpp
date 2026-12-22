@@ -100,7 +100,7 @@ signed main(){
     	int j=get(1,1,n,i);
     	if(a[i]>j&&a[i]==j){
     		ans++;
-    		update(1,1,n,i+)
+    		if(i+2<=n)update(1,1,n,i+2,n,-2);
     	}
     }
 }
