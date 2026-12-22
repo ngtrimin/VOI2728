@@ -95,5 +95,8 @@ signed main(){
     	f[i]=i;
     }
     build(1,1,n);
-    
+    for(int i=1;i<=n;i++){
+    	int j=get(1,1,n,i);
+    	if(a[i]>i&&a[i]-)
+    }
 }
