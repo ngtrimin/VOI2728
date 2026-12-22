@@ -91,5 +91,6 @@ signed main(){
     	}
     }
     ll ans=0;
-    for(int j=0;j<m;j++)
+    for(int j=0;j<m;j++)ans=max(ans,dp[n][j]);
+    cout<<ans;
 }
