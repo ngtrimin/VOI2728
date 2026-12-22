@@ -45,6 +45,7 @@ ll n;
 ll a[MaxN+1];
 ll f[MaxN+1];
 ll st[4*MaxN+1];
+ll lazy[4*MaxN+1];
 
 void build(int id,int l,int r){
 	if(l==r){
