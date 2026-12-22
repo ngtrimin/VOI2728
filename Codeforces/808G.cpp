@@ -44,7 +44,6 @@ const ll LOG=30;
 ll p[MaxN+1];
 ll nxt[MaxN+1][29];
 ll add[MaxN+1][29];
-ll dp[10000+5][1000+5];
 string s,t;
 
 signed main(){
@@ -82,7 +81,7 @@ signed main(){
     		nxt[i][c]=j;
     	}
     }
-    memset(dp,-1,sizeof dp);
+    vector<vector<ll>>dp(n,vector<ll>(m,-1));
     dp[0][0]=0;
     for(int i=1;i<=n;i++){
     	for(int j=0;j<m;j++){
