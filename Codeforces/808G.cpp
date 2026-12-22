@@ -86,6 +86,7 @@ signed main(){
     for(int i=1;i<=n;i++){
     	ll cur=i%2;
     	ll pre=(i-1)%2;
+    	for(int j=0;j<m;j++)dp[cur][j]=-1;
     	for(int j=0;j<m;j++){
     		if(dp[pre][j]==-1)continue;
     		if(s[i]=='?'){
