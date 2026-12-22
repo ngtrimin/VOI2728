@@ -45,5 +45,11 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n;
+    for(int i=1;i<=n;i++){
+    	cin>>a[i];
+    	l[a[i]]=min(l[a[i]],i);
+    	r[a[i]]=max(r[a[i]],i);
+    	f[a[i]]++;
+    }
 }
