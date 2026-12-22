@@ -64,6 +64,12 @@ signed main(){
     		while(j!=0&&t[j]!=ch){
     			j=p[j];
     		}
+    		if(t[j]==ch)j++;
+    		if(j==m+1){
+    			add[i][c]=1;
+    			j=p[j-1];
+    		}
+    		nxt[i][c]=j;
     	}
     }
 }
