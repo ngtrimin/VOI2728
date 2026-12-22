@@ -57,7 +57,7 @@ signed main(){
     	if(t[i]==t[j])j++;
     	p[i]=j;
     }
-    for(int i=1;i<m;i++){
+    for(int i=0;i<m;i++){
     	for(int c=0;c<26;c++){
     		char ch=char(c+'a');
     		int j=i;
