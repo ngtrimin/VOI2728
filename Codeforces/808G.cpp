@@ -87,21 +87,21 @@ signed main(){
     	ll cur=i%2;
     	ll pre=(i-1)%2;
     	for(int j=0;j<m;j++){
-    		if(dp[i-1][j]==-1)continue;
+    		if(dp[pre][j]==-1)continue;
     		if(s[i]=='?'){
     			for(int c=0;c<26;c++){
     				int k=nxt[j][c];
-    				dp[i][k]=max(dp[i][k],dp[i-1][j]+add[j][c]);
+    				dp[cur][k]=max(dp[cur][k],dp[pre][j]+add[j][c]);
     			}
     		}
     		else{
     			int c=s[i]-'a';
     			int k=nxt[j][c];
-    			dp[i][k]=max(dp[i][k],dp[i-1][j]+add[j][c]);
+    			dp[cur][k]=max(dp[cur][k],dp[pre][j]+add[j][c]);
     		}
     	}
     }
     ll ans=0;
-    for(int j=0;j<m;j++)ans=max(ans,dp[n][j]);
+    for(int j=0;j<m;j++)ans=max(ans,dp[n%2][j]);
     cout<<ans;
 }
