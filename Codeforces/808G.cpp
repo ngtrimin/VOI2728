@@ -73,7 +73,7 @@ signed main(){
     	}
     }
     memset(dp,-1,sizeof dp);
-    dp[0][0]=0;
+    for(int j=0;j<=m;j++)dp[0][j]=0;
     for(int i=1;i<=n;i++){
     	for(int j=0;j<m;j++){
     		if(dp[i][j]==-1)continue;
