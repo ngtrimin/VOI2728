@@ -77,6 +77,7 @@ void update(int id,int tl,int tr,int l,int r,ll v){
 }
 
 ll get(int id,int l,int r,int pos){
+	push(id,l,r);
 	if(l>r)return 0;
 	if(l==r)return st[id];
 	int m=l+(r-l)/2;
