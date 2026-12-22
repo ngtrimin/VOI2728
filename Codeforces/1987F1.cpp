@@ -105,22 +105,24 @@ signed main(){
 	    	f[i]=i;
 	    }
 	    build(1,1,n);
-	    ll ans=0;
+	    ll g=0;
 	    for(int i=1;i<n;i++){
 	    	int j=get(1,1,n,i);
 	    	if(a[i]==j){
-	    		ans++;
+	    		g++;
 	    		if(i+2<=n)update(1,1,n,i+2,n,-2);
 	    	}
 	    }
+	    ll ans=g;
+	    ll g=0;
 	    build(1,1,n);
 	    for(int i=n;i>=1;i--){
 	    	int j=get(1,1,n,i);
 	    	if(a[i]==j){
-	    		ans++;
+	    		g++;
 	    		if(i+2<=n)update(1,1,n,i+2,n,-2);
 	    	}
 	    }
-	    cout<<ans<<'\n';
+	    cout<<max(ans,g)<<'\n';
 	}
 }
