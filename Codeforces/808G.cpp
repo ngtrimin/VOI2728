@@ -64,7 +64,7 @@ signed main(){
     		while(j!=0&&t[j+1]!=ch){
     			j=p[j];
     		}
-    		if(t[j]==ch)j++;
+    		if(t[j+1]==ch)j++;
     		if(j==m+1){
     			add[i][c]=1;
     			j=p[m];
