@@ -80,8 +80,13 @@ signed main(){
     		if(s[i]=='?'){
     			for(int c=0;c<26;c++){
     				int k=nxt[j][c];
-    				dp[i][k]=max(dp[i][k],dp[i-1])
+    				dp[i][k]=max(dp[i][k],dp[i-1][j]+add[j][c]);
     			}
+    		}
+    		else{
+    			int c=s[i]-'a';
+    			int k=nxt[j][c];
+    			dp[i][k]=max(dp[i][k],dp[i-1][k]+add[j][c]);
     		}
     	}
     }
