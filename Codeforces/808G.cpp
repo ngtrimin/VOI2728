@@ -67,7 +67,7 @@ signed main(){
     		if(t[j]==ch)j++;
     		if(j==m+1){
     			add[i][c]=1;
-    			j=p[m-1];
+    			j=p[m];
     		}
     		nxt[i][c]=j;
     	}
