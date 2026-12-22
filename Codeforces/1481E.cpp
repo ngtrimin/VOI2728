@@ -55,9 +55,11 @@ signed main(){
     cin>>n;
     for(ll i=1;i<=n;i++){
     	cin>>a[i];
+    	f[a[i]]++;
+    	if(l[a[i]]==0)l[a[i]]=i;
+    	if(r[a[i]]==0)r[a[i]]=i;
     	l[a[i]]=min(l[a[i]],i);
     	r[a[i]]=max(r[a[i]],i);
-    	f[a[i]]++;
     }
     for(ll i=n;i>=1;i--){
     	dp[i]=dp[i+1];
