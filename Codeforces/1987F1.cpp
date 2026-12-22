@@ -53,7 +53,7 @@ void build(int id,int l,int r){
 	}
 	int m=l+(r-l)/2;
 	build(id<<2,l,m);
-	build(id<<2+1,m+1,r);
+	build((id<<2)+1,m+1,r);
 	st[id]=st[id<<2]+st[(id<<2)+1];
 }
 
