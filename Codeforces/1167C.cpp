@@ -83,4 +83,5 @@ signed main(){
     		join(g[j],g[j-1]);
     	}
     }
+    for(int i=1;i<=n;i++)cout<<sz[i]<<' ';
 }
