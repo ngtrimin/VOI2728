@@ -80,7 +80,7 @@ signed main(){
     		g.pb(y);
     	}
     	for(int j=1;j<g.size();j++){
-    		
+    		join(g[j],g[j-1]);
     	}
     }
 }
