@@ -41,6 +41,10 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n,m;
+ll sz[MaxN+1];
+ll par[MaxN+1];
+
 ll find(int u){
 	if(par[u]==u)return u;
 	return par[u]=find(par[u]);
@@ -69,6 +73,7 @@ signed main(){
     for(int i=1;i<=m;i++){
     	ll x;
     	cin>>x;
+    	ll pre=-1;
     	for(int j=1;j<=x;j++){
 
     	}
