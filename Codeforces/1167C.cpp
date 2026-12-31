@@ -73,9 +73,14 @@ signed main(){
     for(int i=1;i<=m;i++){
     	ll x;
     	cin>>x;
-    	ll pre=-1;
+    	vector<ll>g;
     	for(int j=1;j<=x;j++){
-
+    		ll y;
+    		cin>>y;
+    		g.pb(y);
+    	}
+    	for(int j=1;j<g.size();j++){
+    		
     	}
     }
 }
