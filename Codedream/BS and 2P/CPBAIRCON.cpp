@@ -53,7 +53,6 @@ signed main(){
     freopen(NAME".out","w",stdout);
     cin>>n;
     for(int i=1;i<=n;i++)cin>>a[i];
-    umap<ll,ll>f;	
 	cin>>m;
     for(int i=1;i<=m;i++){
     	cin>>b[i].fi>>b[i].se;
@@ -67,7 +66,7 @@ signed main(){
     	ll l=1,r=m;
     	while(l<=r){
     		ll mid=l+(r-l)/2;
-    		if(b[mid]>=a[i]){
+    		if(b[mid].fi>=a[i]){
     			pos=mid;
     			r=mid-1;
     		}
