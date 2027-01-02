@@ -48,7 +48,9 @@ signed main(){
     cin>>n;
     for(int i=1;i<=n;i++)cin>>a[i];
     sort(a+1,a+n+1);
-    for(int i=1;i<=n;i++){
-
+	ll ans=0;
+    for(int i=3;i<=n;i++){
+    	int j=1,k=i-1;
+    	w
     }
 }
