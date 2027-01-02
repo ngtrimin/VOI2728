@@ -67,7 +67,7 @@ signed main(){
     	ll l=1,r=m,t=-1;
     	while(l<=r){
     		int mid=l+(r-l)/2;
-    		if(b[mid]>=a[i]){
+    		if(b[mid].fi>=a[i]){
     			t=mid;
     			r=mid-1;
     		}
