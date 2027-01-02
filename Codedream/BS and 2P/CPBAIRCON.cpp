@@ -53,11 +53,12 @@ signed main(){
     for(int i=1;i<=n;i++){
     	ll y;
     	cin>>b[i]>>y;
-    	x=b[i];
+    	ll x=b[i];
     	if(f.find(x)!=f.end())f[x]=y;
     	else f[x]=min(f[x],y);
     }
+    sort(b+1,b+n+1);
     for(int i=1;i<=n;i++){
-
+    	
     }
 }
