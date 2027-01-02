@@ -62,7 +62,7 @@ signed main(){
     	if(f.find(x)!=f.end())f[x]=y;
     	else f[x]=min(f[x],y);
     }
-    sort(b+1,b+n+1);
+    sort(b+1,b+m+1);
     for(int i=1;i<=n;i++){
     	ll l=1,r=m,t=-1;
     	while(l<=r){
