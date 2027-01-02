@@ -41,6 +41,7 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
@@ -48,10 +49,14 @@ signed main(){
     cin>>n;
     for(int i=1;i<=n;i++)cin>>a[i];
     umap<ll,ll>f;
+	cin>>m;
     for(int i=1;i<=n;i++){
-    	ll x,y;
-    	cin>>x>>y;
+    	ll y;
+    	cin>>b[i]>>y;
     	if(f.find(x)!=f.end())f[x]=y;
     	else f[x]=min(f[x],y);
+    }
+    for(int i=1;i<=n;i++){
+
     }
 }
