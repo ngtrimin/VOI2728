@@ -47,12 +47,15 @@ signed main(){
     freopen(NAME".out","w",stdout);
     cin>>n>>m>>x>>y;
     for(int i=1;i<=n;i++)cin>>a[i];
-    for(int i=1;i<=m;i++)cin>>b[i];
+    for(int i=1;i<=m;i++){
+    	cin>>b[i].fi;
+    	b[i].se=i;
     sort(a+1,a+n+1);
 	sort(b+1,b+m+1);
 	while(i<=n&&j<=m){
 		int sum=b[j]+a[i];
-		if(sum<x)i++;
+		if(sum<x)
 		j++;
 	}
+	if(j!=m+1)
 }
