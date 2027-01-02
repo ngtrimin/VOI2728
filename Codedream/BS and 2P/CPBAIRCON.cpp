@@ -63,7 +63,7 @@ signed main(){
     	b[i].se=min(b[i+1].se,b[i].se);
     }
     for(int i=1;i<=n;i++){
-    	ll pos=lwb(b+1,b+m+1,a[i])-b;
+
     	ans+=b[pos].se;
     }
     cout<<ans;
