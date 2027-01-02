@@ -58,7 +58,7 @@ signed main(){
 		for(int i=1;i<=n;i++){
 			ll pos1=lwb(a+i+1,a+n+1,l-a[i])-a;
 			ll pos2=upb(a+i+1,a+n+1,r-a[i])-a-1;
-			if(pos2>=pos1)ans+=pos2-pos1;
+			if(pos2>=pos1)ans+=pos2-pos1+1;
 		}
 		cout<<ans<<'\n';
 	}
