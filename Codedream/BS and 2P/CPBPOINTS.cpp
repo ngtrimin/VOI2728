@@ -45,5 +45,10 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n>>d;
+    for(int i=1;i<=n;i++)cin>>a[i];
+    sort(a+1,a+n+1);
+    for(int i=1;i<=n;i++){
+
+    }
 }
