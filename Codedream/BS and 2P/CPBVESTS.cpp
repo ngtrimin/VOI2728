@@ -66,5 +66,6 @@ signed main(){
 			j++;
 		}
 	}
-	if(j!=m+1)
+	cout<<ans.size()<<'\n';
+	for(pll v : ans)cout<<v.fi<<' '<<v.se<<'\n';
 }
