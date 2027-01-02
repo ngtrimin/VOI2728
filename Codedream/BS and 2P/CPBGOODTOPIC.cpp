@@ -57,7 +57,7 @@ signed main(){
     sort(c+1,c+n+1);
 	ll ans=0;
 	for(int i=1;i<=n;i++){
-		ll pos=upb(a+i+1,a+n+1,-c[i])-a;
+		ll pos=upb(a+i+1,a+n+1,-c[i])-c;
 		if(pos<=n)ans+=n-pos+1;
 	}
 	cout<<ans;
