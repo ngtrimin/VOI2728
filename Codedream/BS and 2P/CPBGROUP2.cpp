@@ -53,7 +53,8 @@ bool f(ll x){
 			j++;
 		}
 		g++;
-		i=j;
+		if(i!=j)i=j;
+		else i++;
 	}
 	return g<=x;
 }
