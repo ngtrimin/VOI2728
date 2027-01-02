@@ -57,23 +57,10 @@ signed main(){
 	cin>>m;
     for(int i=1;i<=m;i++){
     	cin>>b[i].fi>>b[i].se;
-    	ll x=b[i].fi;
-    	ll y=b[i].se;
-    	if(f.find(x)==f.end())f[x]=y;
-    	else f[x]=min(f[x],y);
     }
     sort(b+1,b+m+1);
-    for(int i=1;i<=n;i++){
-    	ll l=1,r=m,t=-1;
-    	while(l<=r){
-    		int mid=l+(r-l)/2;
-    		if(b[mid].fi>=a[i]){
-    			t=mid;
-    			r=mid-1;
-    		}
-    		else l=mid+1;
-    	}
-    	if(t!=-1)ans+=f[b[t].fi];
+    for(int i=m-1;i>=1;i--){
+    	b[i].se=min(b[i+1].se,b[i].se);
     }
     cout<<ans;
 }
