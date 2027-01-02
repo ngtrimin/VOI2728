@@ -50,5 +50,9 @@ signed main(){
     for(int i=1;i<=m;i++)cin>>b[i];
     sort(a+1,a+n+1);
 	sort(b+1,b+m+1);
-
+	while(i<=n&&j<=m){
+		int sum=b[j]+a[i];
+		if(sum<x)i++;
+		j++;
+	}
 }
