@@ -67,7 +67,11 @@ signed main(){
     	ll l=1,r=m,ans=-1;
     	while(l<=r){
     		int mid=l+(r-l)/2;
-    		if
+    		if(b[mid]>=a[i]){
+    			ans=mid;
+    			r=mid-1;
+    		}
+    		else l=mid+1;
     	}
     	cout<<g<<' '<<f[g]<<'\n';
     }
