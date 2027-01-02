@@ -64,7 +64,7 @@ signed main(){
     }
     sort(b+1,b+n+1);
     for(int i=1;i<=n;i++){
-    	ll l=1,r=m,t=m;
+    	ll l=1,r=m,t=-1;
     	while(l<=r){
     		int mid=l+(r-l)/2;
     		if(b[mid]>=a[i]){
@@ -73,7 +73,7 @@ signed main(){
     		}
     		else l=mid+1;
     	}
-    	cout<<a[i]<<' '<<b[t]<<' '<<f[b[t]]<<'\n';
+    	if(t!=-1)cout<<a[i]<<' '<<b[t]<<' '<<f[b[t]]<<'\n';
     }
     cout<<ans;
 }
