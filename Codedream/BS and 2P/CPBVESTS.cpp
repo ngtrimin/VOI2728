@@ -58,10 +58,12 @@ signed main(){
 	sort(b+1,b+m+1);
 	vector<pll>ans;
 	while(i<=n&&j<=m){
-		if(b[j]<a[i]-x)j++;
-		else if(b[j]>a[i]-y)i++;
+		if(b[j].fi<a[i].fi-x)j++;
+		else if(b[j].fi>a[i].fi-y)i++;
 		else{
-
+			ans.pb({a[i].se,b[j].se});
+			i++;
+			j++;
 		}
 	}
 	if(j!=m+1)
