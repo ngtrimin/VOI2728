@@ -55,8 +55,9 @@ signed main(){
 			int m=l+(r-l)/2;
 			if(a[i]+a[m]<=x){
 				pos=m;
-				r=m-1;
+				l=m+1;
 			}
+			else r=m-1;
 		}
 	}
 }
