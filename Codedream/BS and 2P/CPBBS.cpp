@@ -55,5 +55,11 @@ signed main(){
 			cout<<1;
 			break;
 		}
+		else if(a[m]<x){
+			l=m+1;
+		}
+		else{
+			r=m-1;
+		}
 	}
 }
