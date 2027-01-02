@@ -64,16 +64,16 @@ signed main(){
     }
     sort(b+1,b+n+1);
     for(int i=1;i<=n;i++){
-    	ll l=1,r=m,ans=m;
+    	ll l=1,r=m,f=m;
     	while(l<=r){
     		int mid=l+(r-l)/2;
     		if(b[mid]>=a[i]){
-    			ans=mid;
+    			f=mid;
     			r=mid-1;
     		}
     		else l=mid+1;
     	}
-    	cout<<ans<<' '<<f[b[ans]]<<'\n';
+    	cout<<f<<' '<<f[b[f]]<<'\n';
     }
     cout<<ans;
 }
