@@ -41,6 +41,9 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n,h;
+ll a[MaxN+1];
+
 bool f(ll x){
 	ll g=0;
 	int i=1;
