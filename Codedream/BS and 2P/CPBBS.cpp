@@ -64,5 +64,5 @@ signed main(){
 			r=m-1;
 		}
 	}
-
+	if(!g)cout<<0;
 }
