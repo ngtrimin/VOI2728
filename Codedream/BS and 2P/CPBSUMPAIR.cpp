@@ -45,5 +45,14 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>t;
+    while(t--){
+	    cin>>n>>l>>r;
+	    for(int i=1;i<=n;i++)cin>>a[i];
+	    sort(a+1,a+n+1);
+		for(int i=1;i<=n;i++){
+			ll pos1=lwb(a+i+1,a+n+1,a[i]-l)-a;
+			ll pos2=upb(a+i+1,a+n+1,a[i]-r)-a-1;
+		}
+	}
 }
