@@ -53,6 +53,7 @@ signed main(){
     for(int i=1;i<=n;i++){
     	ll y;
     	cin>>b[i]>>y;
+    	x=b[i];
     	if(f.find(x)!=f.end())f[x]=y;
     	else f[x]=min(f[x],y);
     }
