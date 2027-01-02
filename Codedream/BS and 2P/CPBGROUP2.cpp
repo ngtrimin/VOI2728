@@ -42,7 +42,16 @@ const ll MOD=1e9+7;
 const ll LOG=30;
 
 bool f(ll x){
-
+	ll g=0;
+	int i=1;
+	while(i<=n){
+		int j=i;
+		while(a[j]-a[i]<=h){
+			j++;
+		}
+		g++;
+		i=j;
+	}
 }
 
 signed main(){
