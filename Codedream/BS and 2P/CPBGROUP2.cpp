@@ -41,10 +41,25 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+bool f(ll x){
+
+}
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
     cin>>n>>h;
     for(int i=1;i<=n;i++)cin>>a[i];
+    sort(a+1,a+n+1);
+    ll l=1,r=n,ans=1;
+	while(l<=r){
+		int m=l+(r-l)/2;
+		if(f(m)){
+			ans=m;
+			l=m-1;
+		}
+		else r=m+1;
+	}
+	cout<<ans;
 }
