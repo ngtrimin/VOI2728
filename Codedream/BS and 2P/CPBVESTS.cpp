@@ -56,10 +56,13 @@ signed main(){
     }
     sort(a+1,a+n+1);
 	sort(b+1,b+m+1);
+	vector<pll>ans;
 	while(i<=n&&j<=m){
-		int sum=b[j]+a[i];
-		if(sum<x)
-		j++;
+		if(b[j]<a[i]-x)j++;
+		else if(b[j]>a[i]-y)i++;
+		else{
+
+		}
 	}
 	if(j!=m+1)
 }
