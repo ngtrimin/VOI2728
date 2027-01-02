@@ -51,6 +51,12 @@ signed main(){
 	ll ans=0;
     for(int i=3;i<=n;i++){
     	int j=1,k=i-1;
-    	w
+    	while(j<k){
+    		if(a[j]+a[k]<=a[i])j++;
+    		else{
+    			ans+=(k-j);
+    			k--;
+    		}
+    	}
     }
 }
