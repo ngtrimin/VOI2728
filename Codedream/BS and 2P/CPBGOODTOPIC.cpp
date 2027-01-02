@@ -52,6 +52,7 @@ signed main(){
     sort(c+1,c+n+1);
 	ll ans=0;
 	for(int i=1;i<=n;i++){
-
+		ll pos=lwb(a+i+1,a+n+1,-c[i])-a;
+		if(pos<=n)ans+=pos;
 	}
 }
