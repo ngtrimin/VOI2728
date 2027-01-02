@@ -59,4 +59,5 @@ signed main(){
     		}
     	}
     }
+    cout<<ans;
 }
