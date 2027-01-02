@@ -49,7 +49,7 @@ bool f(ll x){
 	int i=1;
 	while(i<=n){
 		int j=i;
-		while(a[j]-a[i]<=h){
+		while(j<=n&&a[j]-a[i]<=h){
 			j++;
 		}
 		g++;
