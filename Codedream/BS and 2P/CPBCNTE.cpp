@@ -56,16 +56,7 @@ signed main(){
 	while(m--){
 		ll x;
 		cin>>x;
-		int l=1,r=n;
-		while(l<=r){
-			int mid=l+(r-l)/2;
-			if(a[mid]==x){
-				ans++;
-				break;
-			}
-			else if(a[mid]<x)l=mid+1;
-			else r=mid+1;
-		}
+		cout<<x<<'\n';
 	}
 	cout<<ans;
 }
