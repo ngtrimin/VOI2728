@@ -64,7 +64,7 @@ signed main(){
     }
     sort(b+1,b+n+1);
     for(int i=1;i<=n;i++){
-    	ll l=1,r=m,ans=-1;
+    	ll l=1,r=m,ans=m;
     	while(l<=r){
     		int mid=l+(r-l)/2;
     		if(b[mid]>=a[i]){
