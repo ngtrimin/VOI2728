@@ -64,7 +64,7 @@ signed main(){
 				break;
 			}
 			else if(a[mid]<x)l=mid+1;
-			else r=mid+1;
+			else r=mid-1;
 		}
 	}
 	cout<<ans;
