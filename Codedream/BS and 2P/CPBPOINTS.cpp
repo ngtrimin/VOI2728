@@ -48,6 +48,7 @@ signed main(){
     cin>>n>>d;
     for(int i=1;i<=n;i++)cin>>a[i];
     sort(a+1,a+n+1);
+	ans;
     for(int i=1;i<=n;i++){
     	ll l=i+2,r=n,pos=-1;
     	while(l<=r){
@@ -58,6 +59,10 @@ signed main(){
     		}
     		else r=m-1;
     	}
-    	if(pos!=-1)
+    	if(pos!=-1){
+    		ll v=pos-i+1;
+    		ans+=v*(v-1)*(v-2)/6;
+    	}
     }
+    cout<<ans;
 }
