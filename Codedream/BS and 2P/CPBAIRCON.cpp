@@ -45,5 +45,13 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n;
+    for(int i=1;i<=n;i++)cin>>a[i];
+    umap<ll,ll>f;
+    for(int i=1;i<=n;i++){
+    	ll x,y;
+    	cin>>x>>y;
+    	if(f.find(x)!=f.end())f[x]=y;
+    	else f[x]=min(f[x],y);
+    }
 }
