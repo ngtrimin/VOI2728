@@ -41,6 +41,9 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n,d;
+ll a[MaxN+1];
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
@@ -48,7 +51,7 @@ signed main(){
     cin>>n>>d;
     for(int i=1;i<=n;i++)cin>>a[i];
     sort(a+1,a+n+1);
-	ans;
+	ll ans=0;
     for(int i=1;i<=n;i++){
     	ll l=i+2,r=n,pos=-1;
     	while(l<=r){
