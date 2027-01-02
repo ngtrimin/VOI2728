@@ -61,6 +61,7 @@ signed main(){
     sort(a+1,a+n+1);
 	sort(b+1,b+m+1);
 	vector<pll>ans;
+	ll i=1,j=1;
 	while(i<=n&&j<=m){
 		if(b[j].fi<a[i].fi-x)j++;
 		else if(b[j].fi>a[i].fi-y)i++;
