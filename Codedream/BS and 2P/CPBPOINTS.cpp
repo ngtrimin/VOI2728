@@ -60,7 +60,7 @@ signed main(){
     		else r=m-1;
     	}
     	if(pos!=-1){
-    		ll v=pos-i+1;
+    		ll v=pos-i;
     		ans+=v*(v-1)*(v-2)/6;
     	}
     }
