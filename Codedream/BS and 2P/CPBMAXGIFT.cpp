@@ -50,7 +50,7 @@ signed main(){
     sort(a+1,a+n+1);
 	ll ans=0;
 	for(int i=1;i<=n;i++){
-		ll l=1,r=n,pos=-1;
+		ll l=i+1,r=n,pos=-1;
 		while(l<=r){
 			int m=l+(r-l)/2;
 			if(a[i]+a[m]<=x){
