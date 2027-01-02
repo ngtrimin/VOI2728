@@ -52,7 +52,8 @@ signed main(){
     	ll l=i+2,r=n,pos=-1;
     	while(l<=r){
     		int m=l+(r-l)/2;
-    		if(a[m]-a[i]<=x){
+    		if(a[m]-a[i]<=d){
+    			pos=m;
 
     		}
     	}
