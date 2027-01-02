@@ -70,9 +70,9 @@ signed main(){
 		int m=l+(r-l)/2;
 		if(f(m)){
 			ans=m;
-			l=m+1;
+			r=m-1;
 		}
-		else r=m-1;
+		else l=m+1;
 	}
 	cout<<ans;
 }
