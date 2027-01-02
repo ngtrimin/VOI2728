@@ -73,7 +73,8 @@ signed main(){
     		}
     		else l=mid+1;
     	}
-    	ans+=b[pos].se;
+    	if(pos!=-1)ans+=b[pos].se;
+    	else ans+=b[m].se;
     }
     cout<<ans;
 }
