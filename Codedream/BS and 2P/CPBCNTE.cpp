@@ -45,5 +45,24 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n;
+    for(int i=1;i<=n;i++)cin>>a[i];
+    sort(a+1,a+n+1);
+	cin>>m;
+	ll ans=0;
+	while(m--){
+		ll x;
+		cin>>x;
+		int l=1,r=n;
+		while(l<=r){
+			int m=l+(r-l)/2;
+			if(a[m]==x){
+				ans++;
+				break;
+			}
+			else if(a[m]<x)l=m+1;
+			else r=m+1;
+		}
+	}
+	cout<<ans;
 }
