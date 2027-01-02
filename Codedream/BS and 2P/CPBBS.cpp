@@ -49,10 +49,12 @@ signed main(){
     for(int i=1;i<=n;i++)cin>>a[i];
     sort(a+1,a+n+1);
     int l=1,r=n;
+    bool g=false;
 	while(l<=r){
 		int m=l+(r-l)/2;
 		if(a[m]==x){
 			cout<<1;
+			g=true;
 			break;
 		}
 		else if(a[m]<x){
@@ -62,4 +64,5 @@ signed main(){
 			r=m-1;
 		}
 	}
+
 }
