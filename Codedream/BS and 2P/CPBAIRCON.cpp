@@ -57,7 +57,7 @@ signed main(){
 	cin>>m;
     for(int i=1;i<=m;i++){
     	cin>>b[i].fi>>b[i].se;
-    	if(f.find(x)!=f.end())f[x]=y;
+    	if(f.find(b[i].fi)==f.end())f[x]=y;
     	else f[x]=min(f[x],y);
     }
     sort(b+1,b+m+1);
