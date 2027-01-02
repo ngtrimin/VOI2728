@@ -45,5 +45,8 @@ signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
     freopen(NAME".out","w",stdout);
-    
+    cin>>n;
+    for(int i=1;i<=n;i++)cin>>a[i];
+    for(int i=1;i<=n;i++)cin>>b[i];
+    for(int i=1;i<=n;i++)c[i]=a[i]-b[i];
 }
