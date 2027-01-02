@@ -52,6 +52,7 @@ bool f(ll x){
 		g++;
 		i=j;
 	}
+	return g<=x;
 }
 
 signed main(){
