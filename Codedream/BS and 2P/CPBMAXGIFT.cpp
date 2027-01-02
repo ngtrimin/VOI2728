@@ -59,5 +59,6 @@ signed main(){
 			}
 			else r=m-1;
 		}
+		ans=max(ans,a[m]+a[i]);
 	}
 }
