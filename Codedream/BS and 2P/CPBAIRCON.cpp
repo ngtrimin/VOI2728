@@ -73,7 +73,7 @@ signed main(){
     		}
     		else l=mid+1;
     	}
-    	cout<<t<<' '<<f[b[t]]<<'\n';
+    	cout<<b[t]<<' '<<f[b[t]]<<'\n';
     }
     cout<<ans;
 }
