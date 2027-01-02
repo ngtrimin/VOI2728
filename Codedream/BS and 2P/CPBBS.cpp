@@ -51,6 +51,9 @@ signed main(){
     int l=1,r=n;
 	while(l<=r){
 		int m=l+(r-l)/2;
-
+		if(a[m]==x){
+			cout<<1;
+			break;
+		}
 	}
 }
