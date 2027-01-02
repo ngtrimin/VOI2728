@@ -49,4 +49,9 @@ signed main(){
     for(int i=1;i<=n;i++)cin>>a[i];
     for(int i=1;i<=n;i++)cin>>b[i];
     for(int i=1;i<=n;i++)c[i]=a[i]-b[i];
+    sort(c+1,c+n+1);
+	ll ans=0;
+	for(int i=1;i<=n;i++){
+
+	}
 }
