@@ -54,8 +54,10 @@ signed main(){
     		int m=l+(r-l)/2;
     		if(a[m]-a[i]<=d){
     			pos=m;
-
+    			l=m+1;
     		}
+    		else r=m-1;
     	}
+    	if(pos!=-1)
     }
 }
