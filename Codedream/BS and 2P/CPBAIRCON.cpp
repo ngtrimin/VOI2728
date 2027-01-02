@@ -50,7 +50,7 @@ signed main(){
     for(int i=1;i<=n;i++)cin>>a[i];
     umap<ll,ll>f;
 	cin>>m;
-    for(int i=1;i<=n;i++){
+    for(int i=1;i<=m;i++){
     	ll y;
     	cin>>b[i]>>y;
     	ll x=b[i];
