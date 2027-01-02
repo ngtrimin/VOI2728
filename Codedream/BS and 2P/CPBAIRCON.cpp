@@ -63,7 +63,16 @@ signed main(){
     	b[i].se=min(b[i+1].se,b[i].se);
     }
     for(int i=1;i<=n;i++){
-
+    	ll pos=-1;
+    	ll l=1,r=m;
+    	while(l<=r){
+    		ll mid=l+(r-l)/2;
+    		if(b[mid]>=a[i]){
+    			pos=mid;
+    			r=mid-1;
+    		}
+    		else l=mid+1;
+    	}
     	ans+=b[pos].se;
     }
     cout<<ans;
