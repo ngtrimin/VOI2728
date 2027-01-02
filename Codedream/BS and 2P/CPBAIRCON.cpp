@@ -65,7 +65,7 @@ signed main(){
     sort(b+1,b+n+1);
     for(int i=1;i<=n;i++){
     	ll g=*lwb(b+1,b+n+1,a[i]);
-    	ans+=f[g];
+    	cout<<g<<' '<<f[g]<<'\n';
     }
     cout<<ans;
 }
