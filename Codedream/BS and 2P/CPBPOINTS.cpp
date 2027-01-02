@@ -61,7 +61,7 @@ signed main(){
     	}
     	if(pos!=-1){
     		ll v=pos-i;
-    		ans+=v*(v-1)*(v-2)/6;
+    		ans+=v*(v-1)/2;
     	}
     }
     cout<<ans;
