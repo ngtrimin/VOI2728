@@ -44,6 +44,8 @@ const ll LOG=30;
 ll n;
 ll a[MaxN+1];
 ll b[MaxN+1];
+ll ans=0;
+ll m;
 
 signed main(){
     ntm;
