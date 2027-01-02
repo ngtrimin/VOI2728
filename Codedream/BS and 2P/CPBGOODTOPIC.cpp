@@ -41,6 +41,10 @@ const ll INF=1e18;
 const ll MOD=1e9+7;
 const ll LOG=30;
 
+ll n;
+ll a[MaxN+1];
+ll b[MaxN+1];
+
 signed main(){
     ntm;
     freopen(NAME".inp","r",stdin);
@@ -53,6 +57,7 @@ signed main(){
 	ll ans=0;
 	for(int i=1;i<=n;i++){
 		ll pos=lwb(a+i+1,a+n+1,-c[i])-a;
-		if(pos<=n)ans+=pos;
+		if(pos<=n)ans+=n-pos+1;
 	}
+	cout<<ans;
 }
