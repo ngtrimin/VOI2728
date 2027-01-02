@@ -49,6 +49,12 @@ signed main(){
     for(int i=1;i<=n;i++)cin>>a[i];
     sort(a+1,a+n+1);
     for(int i=1;i<=n;i++){
+    	ll l=i+2,r=n,pos=-1;
+    	while(l<=r){
+    		int m=l+(r-l)/2;
+    		if(a[m]-a[i]<=x){
 
+    		}
+    	}
     }
 }
