@@ -56,9 +56,7 @@ signed main(){
     umap<ll,ll>f;	
 	cin>>m;
     for(int i=1;i<=m;i++){
-    	ll y;
-    	cin>>b[i]>>y;
-    	ll x=b[i];
+    	cin>>b[i].fi>>b[i].se;
     	if(f.find(x)!=f.end())f[x]=y;
     	else f[x]=min(f[x],y);
     }
